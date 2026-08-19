@@ -49,6 +49,27 @@ class TestBrowsing:
         body = client.get("/claims", params={"q": "vitamin", "limit": 10}).json()
         assert all("vitamin" in c["canonical_text"].lower() for c in body["claims"])
 
+    def test_blank_filters_mean_no_filter(self):
+        """Regression: the viewer returned zero claims on every page load.
+
+        Browsers submit an unset <select> as `topic=` — an empty string, not an
+        omitted parameter. Treating "" as a real filter value made the endpoint
+        search for claims whose topic is literally the empty string, which
+        matches nothing. The API still answered 200, so the bug looked like an
+        empty corpus rather than a broken query.
+        """
+        with TestClient(create_app()) as client:
+            unfiltered = client.get("/claims", params={"limit": 1}).json()["total"]
+            blank = client.get("/claims?q=&topic=&limit=1").json()["total"]
+            assert blank == unfiltered > 0
+
+    def test_a_real_topic_still_narrows_results(self, client):
+        """The fix must not turn topic filtering into a no-op."""
+        every = client.get("/claims", params={"limit": 1}).json()["total"]
+        topic = client.get("/topics").json()["topics"][0]["topic"]
+        filtered = client.get("/claims", params={"topic": topic, "limit": 1}).json()
+        assert 0 < filtered["total"] < every
+
     def test_listing_is_deterministic(self, client):
         a = client.get("/claims", params={"limit": 10}).json()["claims"]
         b = client.get("/claims", params={"limit": 10}).json()["claims"]

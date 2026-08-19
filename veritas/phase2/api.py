@@ -98,11 +98,19 @@ def create_app(p2: Phase2Settings | None = None) -> Any:
         """Browse claims. Substring search, so results are explainable."""
         index = state["index"]
         needle = q.lower().strip()
+        # An empty `topic=` means "no filter", not "topic is the empty string".
+        # Browsers submit unset <select> values as empty strings, so treating
+        # "" as a real filter value silently returns zero results for every
+        # default page load.
+        wanted_topic = (topic or "").strip() or None
         matches = [
             node
             for node in state["nodes"].values()
             if (not needle or needle in node.canonical_text.lower())
-            and (topic is None or (node.node_id in index and index[node.node_id].topic == topic))
+            and (
+                wanted_topic is None
+                or (node.node_id in index and index[node.node_id].topic == wanted_topic)
+            )
         ]
         matches.sort(key=lambda n: n.node_id)
         window = matches[offset : offset + limit]

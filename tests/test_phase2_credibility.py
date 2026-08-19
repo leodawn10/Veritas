@@ -8,6 +8,7 @@ naive aggregation report high confidence in whatever got the most press.
 """
 
 from datetime import date
+from typing import ClassVar
 
 import pytest
 
@@ -128,7 +129,9 @@ class TestFeatureTransparency:
 class TestIndividualFeatures:
     def test_citations_are_log_scaled_not_linear(self):
         def cited(n):
-            return explain_source(source("s", metadata={"cited_by_count": n}), today=TODAY).citation_score
+            return explain_source(
+                source("s", metadata={"cited_by_count": n}), today=TODAY
+            ).citation_score
 
         # Doubling citations must not double the contribution, or one review
         # dominates every aggregation it appears in.
@@ -140,11 +143,16 @@ class TestIndividualFeatures:
         assert huge.citation_score == pytest.approx(1.0)
 
     def test_malformed_citation_count_does_not_crash(self):
-        assert explain_source(source("s", metadata={"cited_by_count": "many"}), today=TODAY).citation_score == 0.0
+        features = explain_source(
+            source("s", metadata={"cited_by_count": "many"}), today=TODAY
+        )
+        assert features.citation_score == 0.0
 
     def test_recency_decays_with_age(self):
         def recency(year):
-            return explain_source(source("s", published_at=date(year, 1, 1)), today=TODAY).recency_score
+            return explain_source(
+                source("s", published_at=date(year, 1, 1)), today=TODAY
+            ).recency_score
 
         assert recency(2025) > recency(2015) > recency(2000)
 
@@ -280,7 +288,9 @@ class TestIndependence:
 
 
 class TestBeliefAggregation:
-    NODE_SOURCES = {"n1": {"s_target"}, "n2": {"s1"}, "n3": {"s2"}, "n4": {"s3"}}
+    NODE_SOURCES: ClassVar[dict[str, set[str]]] = {
+        "n1": {"s_target"}, "n2": {"s1"}, "n3": {"s2"}, "n4": {"s3"},
+    }
 
     def _supporting_edges(self, *others):
         return [edge(other, "n1", "supports") for other in others]

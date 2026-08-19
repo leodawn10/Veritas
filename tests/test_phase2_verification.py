@@ -225,7 +225,8 @@ class TestVerifierFailureModes:
 
                 return SimpleNamespace(json=_raise)
 
-        assert IndependentVerifier(Broken()).verify("A claim.", [SPAN]).verdicts[0].status == "unchecked"
+        report = IndependentVerifier(Broken()).verify("A claim.", [SPAN])
+        assert report.verdicts[0].status == "unchecked"
 
     def test_invalid_status_is_rejected(self):
         client = FakeVerifier([verdict("probably fine")])

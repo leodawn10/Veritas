@@ -96,8 +96,14 @@ class TestScopeMismatch:
         scope mismatch with opposing polarity would be reported as a real
         contradiction, which is the exact error the typology exists to prevent.
         """
-        a = facts("n1", "D reduces fractures.", polarity="affirms", qualifiers={"population": "elderly"})
-        b = facts("n2", "D does not reduce fractures.", polarity="denies", qualifiers={"population": "infants"})
+        a = facts(
+            "n1", "D reduces fractures.", polarity="affirms",
+            qualifiers={"population": "elderly"},
+        )
+        b = facts(
+            "n2", "D does not reduce fractures.", polarity="denies",
+            qualifiers={"population": "infants"},
+        )
         result = classify_contradiction(a, b, SOURCES)
         assert result.contradiction_type == "scope_mismatch"
         assert result.downgraded is True
@@ -110,8 +116,14 @@ class TestScopeMismatch:
 
     def test_matching_scope_does_not_downgrade(self):
         """Same population must fall through — otherwise nothing is ever a conflict."""
-        a = facts("n1", "D reduces fractures.", polarity="affirms", qualifiers={"population": "elderly"})
-        b = facts("n2", "D does not reduce fractures.", polarity="denies", qualifiers={"population": "elderly"})
+        a = facts(
+            "n1", "D reduces fractures.", polarity="affirms",
+            qualifiers={"population": "elderly"},
+        )
+        b = facts(
+            "n2", "D does not reduce fractures.", polarity="denies",
+            qualifiers={"population": "elderly"},
+        )
         result = classify_contradiction(a, b, SOURCES)
         assert result.contradiction_type == "direct_negation"
         assert result.downgraded is False
@@ -123,8 +135,13 @@ class TestScopeMismatch:
         absence as disagreement would downgrade most real conflicts in the graph,
         since qualifier coverage is far from complete.
         """
-        a = facts("n1", "D reduces fractures.", polarity="affirms", qualifiers={"population": "elderly"})
-        b = facts("n2", "D does not reduce fractures.", polarity="denies", qualifiers={})
+        a = facts(
+            "n1", "D reduces fractures.", polarity="affirms",
+            qualifiers={"population": "elderly"},
+        )
+        b = facts(
+            "n2", "D does not reduce fractures.", polarity="denies", qualifiers={},
+        )
         assert classify_contradiction(a, b, SOURCES).contradiction_type == "direct_negation"
 
 
@@ -138,7 +155,10 @@ class TestNumericDisagreement:
 
     def test_identical_magnitudes_are_not_a_disagreement(self):
         a = facts("n1", "Reduces risk.", polarity="affirms", qualifiers={"effect_size": "20%"})
-        b = facts("n2", "Does not reduce risk.", polarity="denies", qualifiers={"effect_size": "20%"})
+        b = facts(
+            "n2", "Does not reduce risk.", polarity="denies",
+            qualifiers={"effect_size": "20%"},
+        )
         assert classify_contradiction(a, b, SOURCES).contradiction_type == "direct_negation"
 
     def test_undetermined_direction_is_disclosed_not_hidden(self):
@@ -219,7 +239,10 @@ class TestLlmFallback:
         return facts("n1", "D and bones."), facts("n2", "D and bones.", source_ids=("src_b",))
 
     def test_llm_is_not_called_when_rules_decide(self):
-        client = self.FakeLLM({"contradiction_type": "methodological", "rationale": "", "is_real_conflict": True})
+        client = self.FakeLLM(
+            {"contradiction_type": "methodological", "rationale": "",
+             "is_real_conflict": True}
+        )
         a = facts("n1", "D reduces fractures.", polarity="affirms")
         b = facts("n2", "D does not reduce fractures.", polarity="denies")
         result = ContradictionTyper(SOURCES, client).classify(a, b)
@@ -228,7 +251,8 @@ class TestLlmFallback:
 
     def test_llm_fills_in_when_rules_are_silent(self):
         client = self.FakeLLM(
-            {"contradiction_type": "scope_mismatch", "rationale": "different cohorts", "is_real_conflict": False}
+            {"contradiction_type": "scope_mismatch",
+             "rationale": "different cohorts", "is_real_conflict": False}
         )
         result = ContradictionTyper(SOURCES, client).classify(*self._undetermined_pair())
         assert result.contradiction_type == "scope_mismatch"
@@ -240,10 +264,13 @@ class TestLlmFallback:
         client = self.FakeLLM(
             {"contradiction_type": "direct_negation", "rationale": "r", "is_real_conflict": True}
         )
-        assert ContradictionTyper(SOURCES, client).classify(*self._undetermined_pair()).downgraded is False
+        result = ContradictionTyper(SOURCES, client).classify(*self._undetermined_pair())
+        assert result.downgraded is False
 
     def test_invalid_type_from_model_is_rejected(self):
-        client = self.FakeLLM({"contradiction_type": "vibes", "rationale": "", "is_real_conflict": True})
+        client = self.FakeLLM(
+            {"contradiction_type": "vibes", "rationale": "", "is_real_conflict": True}
+        )
         result = ContradictionTyper(SOURCES, client).classify(*self._undetermined_pair())
         assert result.contradiction_type is None
         assert result.decided_by == "llm_error"
@@ -267,7 +294,8 @@ class TestLlmFallback:
 
                 return SimpleNamespace(json=_raise)
 
-        assert ContradictionTyper(SOURCES, Broken()).classify(*self._undetermined_pair()).decided_by == "llm_error"
+        result = ContradictionTyper(SOURCES, Broken()).classify(*self._undetermined_pair())
+        assert result.decided_by == "llm_error"
 
     def test_no_client_leaves_the_pair_undetermined(self):
         result = ContradictionTyper(SOURCES, None).classify(*self._undetermined_pair())
