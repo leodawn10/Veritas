@@ -1,0 +1,91 @@
+{
+  "config_hash": "5af931a259e49bf8",
+  "extraction": {
+    "config_hash": "5af931a259e49bf8",
+    "corpus_span_fidelity": {
+      "exact_pct": 100.0,
+      "spans_checked": 1972,
+      "violations": 0
+    },
+    "gold_documents": 40,
+    "llm_status": "LLM extractor not evaluated: no Anthropic credentials in this environment (ANTHROPIC_API_KEY unset). Run `veritas eval --suite extraction` with credentials to populate.",
+    "results": [
+      {
+        "claims_per_gold_sentence": 1.392,
+        "documents": 40,
+        "extractor": "rule",
+        "f1": 0.6528,
+        "false_negatives": 55,
+        "false_positives": 79,
+        "gold_claim_sentences": 181,
+        "precision": 0.6146,
+        "predicted_claims": 252,
+        "qualifier_coverage_rate": 0.3849,
+        "recall": 0.6961,
+        "seconds_per_document": 0.0007,
+        "seconds_total": 0.027,
+        "span_fidelity_pct": 100.0,
+        "span_fidelity_violations": 0,
+        "true_positives": 126,
+        "unresolved_reference_rate": 0.0
+      },
+      {
+        "claims_per_gold_sentence": 1.392,
+        "documents": 40,
+        "extractor": "rule-nodq",
+        "f1": 0.6528,
+        "false_negatives": 55,
+        "false_positives": 79,
+        "gold_claim_sentences": 181,
+        "precision": 0.6146,
+        "predicted_claims": 252,
+        "qualifier_coverage_rate": 0.3849,
+        "recall": 0.6961,
+        "seconds_per_document": 0.0007,
+        "seconds_total": 0.027,
+        "span_fidelity_pct": 100.0,
+        "span_fidelity_violations": 0,
+        "true_positives": 126,
+        "unresolved_reference_rate": 0.0794
+      },
+      {
+        "claims_per_gold_sentence": 1.392,
+        "documents": 40,
+        "extractor": "rule-dnoq",
+        "f1": 0.6528,
+        "false_negatives": 55,
+        "false_positives": 79,
+        "gold_claim_sentences": 181,
+        "precision": 0.6146,
+        "predicted_claims": 252,
+        "qualifier_coverage_rate": 0.0,
+        "recall": 0.6961,
+        "seconds_per_document": 0.0014,
+        "seconds_total": 0.056,
+        "span_fidelity_pct": 100.0,
+        "span_fidelity_violations": 0,
+        "true_positives": 126,
+        "unresolved_reference_rate": 0.0
+      },
+      {
+        "claims_per_gold_sentence": 1.392,
+        "documents": 40,
+        "extractor": "rule-nodnoq",
+        "f1": 0.6528,
+        "false_negatives": 55,
+        "false_positives": 79,
+        "gold_claim_sentences": 181,
+        "precision": 0.6146,
+        "predicted_claims": 252,
+        "qualifier_coverage_rate": 0.0,
+        "recall": 0.6961,
+        "seconds_per_document": 0.0005,
+        "seconds_total": 0.018,
+        "span_fidelity_pct": 100.0,
+        "span_fidelity_violations": 0,
+        "true_positives": 126,
+        "unresolved_reference_rate": 0.0794
+      }
+    ]
+  }
+}

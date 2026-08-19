@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.DS_Store
+
+# Secrets. Never commit real values — see .env.example for the shape.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Machine-local Claude Code permissions, not project config.
+.claude/
+
+# LLM response cache — large, regenerable, and machine-local. It also contains
+# verbatim model responses, which is not something to publish by default.
+.cache/
+
+# Build outputs, not source. Regenerate with `make ingest index extract graph`.
+artifacts/*.sqlite
+artifacts/*.sqlite-shm
+artifacts/*.sqlite-wal
+artifacts/*.faiss
+artifacts/*.jsonl
+artifacts/*.pkl
+artifacts/graph.v1.json
+
+# Phase 2 build output: 2.2MB of candidate pairs, regenerable with
+# `make candidates`. The small measured reports next to it ARE committed —
+# they are the numbers the README cites.
+artifacts/phase2/candidates.json
+artifacts/phase2/candidates_fixture.json
+
+# The 50-node fixture IS committed: Phase 2 develops against it without
+# running the pipeline.
+!artifacts/fixtures/

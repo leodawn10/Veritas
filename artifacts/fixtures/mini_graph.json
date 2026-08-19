@@ -1,0 +1,2286 @@
+{
+  "build_metadata": {
+    "config_hash": "5af931a259e49bf8",
+    "counts": {
+      "edges": 0,
+      "multi_source_nodes": 21,
+      "nodes": 50,
+      "nodes_with_qualifiers": 35,
+      "sources": 63
+    },
+    "fixture": true,
+    "phase": 1,
+    "purpose": "50-node subset so Phase 2 can develop and test without running the pipeline. Nodes are selected for coverage (multi-source, qualifier-bearing, multi-member first), not at random."
+  },
+  "contract_version": "1.1.0",
+  "edges": [],
+  "nodes": [
+    {
+      "canonical_text": "Compared with control interventions, TRE significantly improved HOMA-IR (MD = -0.58, 95% CI: -0.87 to -0.30), QUICKI (MD = 0.08, 95% CI: 0.04 to 0.13), and HDL (MD = 1.97 mg/dL, 95% CI: 0.96 to 2.99).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_b0be3bbdfc6dab13"
+      ],
+      "node_id": "node_001cf7c2c0a560f3",
+      "qualifiers": {
+        "comparator": "control interventions",
+        "dose": "1.97 mg/d",
+        "effect_size": "MD = -0.58"
+      },
+      "source_ids": [
+        "src_2ffb099dace54518"
+      ]
+    },
+    {
+      "canonical_text": "Cross-referencing with NFCMS data shows that daily oil consumption among lactating women (32.1 g/day) delivers 15.0 g of pure SFAs, exhausting 75.0% of the maximum daily Codex NRV-NCD limit (20 g/day) from cooking oil alone.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_7978c9819f9ca22d"
+      ],
+      "node_id": "node_0e29902f496b99d3",
+      "qualifiers": {
+        "dose": "32.1 g/day",
+        "effect_size": "75.0%",
+        "population": "women"
+      },
+      "source_ids": [
+        "src_992dec0bddf74208"
+      ]
+    },
+    {
+      "canonical_text": "Although dietary cholesterol from eggs has been a focus of dietary guidelines, recent evidence suggests that saturated fat has a greater impact on LDL cholesterol.<h4>Objectives</h4>This study examined the independent effects of dietary cholesterol and saturated fat on LDL concentrations.<h4>Methods</h4>In this randomized, controlled, cross-over study (clinicaltrials.gov, NCT05267522), 61 adults (age 39 ± 12 y, BMI 25.8 ± 5.9 kg/m<sup>2</sup>) with baseline LDL cholesterol <3.5 mmol/L (135.3 μg/dL) were assigned to 3 isocaloric diets for 5 wk each: high-cholesterol (600 mg/d), low-saturated fat (6%) including 2 eggs/d (EGG).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_096a895ab9fa89dc",
+        "rc_09c289ce2f3c0b68"
+      ],
+      "node_id": "node_13515c3c7c71a20e",
+      "qualifiers": {
+        "dose": "3.5 mmol",
+        "effect_size": "or 5",
+        "population": "adults"
+      },
+      "source_ids": [
+        "src_bbd6df22da8a6e45"
+      ]
+    },
+    {
+      "canonical_text": "At week 12, 36.4% of participants in the PL group achieved TG ≤ 150 mg/dL, compared with 13.6% in the standard group (p = 0.041).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_db33f62db14a9102"
+      ],
+      "node_id": "node_1528d2b44f28f0a5",
+      "qualifiers": {
+        "dose": "150 mg/d",
+        "effect_size": "36.4%",
+        "population": "participants"
+      },
+      "source_ids": [
+        "src_4913fe61c5ddbdd9"
+      ]
+    },
+    {
+      "canonical_text": "11 November 2016) compared the effects of a 12-week Low-LA diet (2.5% energy) versus a High-LA diet (10.0% energy) in healthy adults.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_f924715415b8b896"
+      ],
+      "node_id": "node_167baeff563961fb",
+      "qualifiers": {
+        "comparator": "a High-LA diet",
+        "effect_size": "2.5%",
+        "population": "healthy adults",
+        "timeframe": "12-week"
+      },
+      "source_ids": [
+        "src_09d8880761b22bdd"
+      ]
+    },
+    {
+      "canonical_text": "The REE was assessed by indirect calorimetry, and longitudinal trajectories were evaluated using Linear Mixed Models (LMMs) in 98 participants to account for baseline variability and to maximize data retention.<h4>Results</h4>The mean age of participants in this sub-analysis was 45.3 years (SD 10.8), and 73.1% were women.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_b1481216ff498e1f"
+      ],
+      "node_id": "node_1b3a686b7bd56255",
+      "qualifiers": {
+        "effect_size": "73.1%",
+        "population": "participants",
+        "timeframe": "45.3 year"
+      },
+      "source_ids": [
+        "src_41eab4532ea41371"
+      ]
+    },
+    {
+      "canonical_text": "Colorectal cancer (CRC) remains one of the most prevalent malignancies worldwide and is the second largest contributor to both incidence and mortality, underscoring the urgent need for effective prevention strategies.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_7d87071285fea983",
+        "rc_f9a7b5a44a112b55"
+      ],
+      "node_id": "node_213153b02d0bdd48",
+      "qualifiers": {},
+      "source_ids": [
+        "src_ae665fbbc1c72c9f",
+        "src_b83639c8a12fffa2"
+      ]
+    },
+    {
+      "canonical_text": "The hazard ratios and population-attributable risk (PAR) percentages of incident AF associated with 23 risk factors were examined, including 3 social factors, 7 health behaviours, 6 cardiometabolic factors, 6 clinical comorbidities, and the genetic risk score (GRS), across 3 age groups (40-49, 50-59, and 60-69 years) and 3 genetic risk groups (low, moderate, and high GRS).<h4>Results</h4>After a follow-up of 5 027 587 person-years, 23 847 participants developed AF.",
+      "claim_type": "correlational",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_e5acc56c94c3084d"
+      ],
+      "node_id": "node_24560592416987c3",
+      "qualifiers": {
+        "dose": "3 g",
+        "population": "participants",
+        "timeframe": "69 year"
+      },
+      "source_ids": [
+        "src_72d72b40c531cbf2"
+      ]
+    },
+    {
+      "canonical_text": "Mean BMD was 0.931 ± 0.10 vs 1.005 ± 0.10 g/cm² at the lumbar spine, 0.773 ± 0.09 vs 0.849 ± 0.10 g/cm² at the femoral neck, and 0.907 ± 0.09 vs 0.977 ± 0.09 g/cm² at the total femur, with a mean difference of 0.07 g/cm² across sites, p < 0.001.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_57261bfc963985e3",
+        "rc_98caf96576a9b704"
+      ],
+      "node_id": "node_2489b82b8bc178ea",
+      "qualifiers": {
+        "dose": "0.10 g",
+        "effect_size": "SMD = 0.17"
+      },
+      "source_ids": [
+        "src_169e1170347620f2",
+        "src_fb568ad805f9c00c"
+      ]
+    },
+    {
+      "canonical_text": "Effect of combined exercise and nutrition on bone density in postmenopausal women-a systematic review and meta-analysis.\n\n<h4>Background</h4>Postmenopausal women are subject to hormonal fluctuations, a rapid decline in bone mineral density (BMD) and a significant increase in fracture risk, and both exercise and nutritional interventions have a positive impact on BMD.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_902f30acc88de078",
+        "rc_a80f1c0424aaa9ab"
+      ],
+      "node_id": "node_2e533b245402d5f4",
+      "qualifiers": {
+        "population": "postmenopausal women"
+      },
+      "source_ids": [
+        "src_169e1170347620f2",
+        "src_36336c51802be832"
+      ]
+    },
+    {
+      "canonical_text": "body mass index, 25.8 [2.2] kg/m<sup>2</sup>.",
+      "claim_type": "definitional",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_45dc75b1c1cf8a42",
+        "rc_f9b874c6a81a55c6"
+      ],
+      "node_id": "node_309cfb09972e04cc",
+      "qualifiers": {},
+      "source_ids": [
+        "src_6c5282ac962e6aff",
+        "src_8da3c629077c6d3f"
+      ]
+    },
+    {
+      "canonical_text": "In this review article, we analyzed over 50 clinical studies in which IF, conducted by alternate day fasting (ADF) or time-restricted feeding (TRF), was compared with the caloric restriction approach.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_bc2a3b064aafe60a",
+        "rc_bd6f66b36f1ec9bf"
+      ],
+      "node_id": "node_37a23b6dfd95de9f",
+      "qualifiers": {
+        "comparator": "the caloric restriction approach",
+        "population": "adults with overweight or a high normal weight"
+      },
+      "source_ids": [
+        "src_6c5282ac962e6aff",
+        "src_83b867fc02f68896"
+      ]
+    },
+    {
+      "canonical_text": "Due to the low sample size and power, larger studies are warranted to confirm these results.",
+      "claim_type": "normative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_30d13d4bf9b1d8b8",
+        "rc_ccbd27c2bd414074"
+      ],
+      "node_id": "node_4112f51136780405",
+      "qualifiers": {},
+      "source_ids": [
+        "src_a0e7e1e6feb83a17",
+        "src_e43a3d4577d09d77"
+      ]
+    },
+    {
+      "canonical_text": "Gut microbes mediate the synergistic effects of dietary cholesterol and saturated fat in driving fibrosing MASH\n\n<h4>ABSTRACT</h4>  Metabolic dysfunction-associated steatotic liver disease (MASLD) affects approximately one-third of the global population and can progress to metabolic dysfunction-associated steatohepatitis (MASH) with fibrosis, increasing risk of cirrhosis, hepatocellular carcinoma, and mortality.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_5e4d75ddb838a626",
+        "rc_92c0bb90fc53a2a0"
+      ],
+      "node_id": "node_46abd1ff23cc6f84",
+      "qualifiers": {},
+      "source_ids": [
+        "src_a425d8203b4f467a",
+        "src_ec3e201ad4c549eb"
+      ]
+    },
+    {
+      "canonical_text": "Synergistic Effects of Combined Resistance Exercise and Vitamin D Supplementation on Cardiometabolic Profiles and Functional Capacities in Elderly Women with Type 2 Diabetes\n\n<h4>Background: </h4> /Objectives: This 12-week randomized controlled trial investigated whether progressive resistance training combined with vitamin D supplementation produces synergistic improvements in cardiometabolic profiles and functional capacities compared with monotherapies in elderly Korean women with type 2 diabetes mellitus (T2DM) and vitamin D deficiency. <h4>Methods:</h4> In a 2×2 factorial design, 52 women (aged 65–80 years) with T2DM and serum 25(OH)D &lt;20 ng/mL were assigned to four groups: Exercise + Vitamin D (Ex+VitD, n=15), Exercise + Placebo (Ex+Placebo, n=13), Vitamin D only (VitD, n=11), or Control (n=13).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_66719c0ede5a94e1",
+        "rc_abffda33cfbe4cfb"
+      ],
+      "node_id": "node_483b58524a95a63c",
+      "qualifiers": {
+        "comparator": "monotherapies in elderly Korean women wi",
+        "dose": "2,000 IU/day",
+        "effect_size": "−0.13%",
+        "population": "Elderly Women with Type 2 Diabetes",
+        "timeframe": "12-week"
+      },
+      "source_ids": [
+        "src_5608d998c2133314"
+      ]
+    },
+    {
+      "canonical_text": "Patients with PD were randomized 1:1 to receive 2000 IU/d of vitamin D3 or no additional treatment (control) for 12 weeks.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_00cc51a642d0ad76"
+      ],
+      "node_id": "node_4843077951cd4e0c",
+      "qualifiers": {
+        "dose": "2000 IU/d",
+        "effect_size": "or 12",
+        "population": "Patients with PD were randomized 1",
+        "timeframe": "12 week"
+      },
+      "source_ids": [
+        "src_58f892e7cb1e62a5"
+      ]
+    },
+    {
+      "canonical_text": "CONCLUSIONS: In patients with post-sleeve weight regain, a 12-week TRE + CR intervention did not produce superior effects compared with CR alone on anthropometric, metabolic, or psychological outcomes.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_34c4a82872b55597"
+      ],
+      "node_id": "node_49084e38a034fd27",
+      "qualifiers": {
+        "comparator": "CR alone on anthropometric",
+        "population": "patients with post-sleeve weight regain",
+        "timeframe": "12-week"
+      },
+      "source_ids": [
+        "src_94e588ea50e8ce0f"
+      ]
+    },
+    {
+      "canonical_text": "Changes in bone mineral density and fractures during 2 years of low-dose glucocorticoid treatment for rheumatoid arthritis: a systematic literature review and individual participant data meta-analysis.\n\n<h4>Objective</h4>To evaluate the effects of 2 years of low-dose glucocorticoid (GC) treatment on bone mineral density and fracture risk in patients with rheumatoid arthritis (RA).<h4>Methods</h4>We performed a protocolised (dx.doi.org/10.17504/protocols.io.6qpvr3ombvmk/v1) systematic literature review and individual participant data meta-analysis of randomised trials in early and established RA, which compared GCs at ≤7.5 mg prednisone equivalent/day with placebo or standard of care.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_745206c39e5e8d2f"
+      ],
+      "node_id": "node_4e7c015d59b24603",
+      "qualifiers": {
+        "dose": "7.5 mg",
+        "population": "patients with rheumatoid arthritis",
+        "timeframe": "2 year"
+      },
+      "source_ids": [
+        "src_9e9215b86c346bde"
+      ]
+    },
+    {
+      "canonical_text": "Spearman's rank correlation, simple and quadratic weighted kappa statistics and the Bland-Altman method were used to explore validity of the diet history compared to nutritional biomarkers.<h4>Results</h4>Thirteen female participants (median age 24 years.",
+      "claim_type": "correlational",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_650e57fda9a5abff"
+      ],
+      "node_id": "node_54d3836389f26775",
+      "qualifiers": {
+        "comparator": "nutritional biomarkers",
+        "population": "female participants",
+        "timeframe": "24 year"
+      },
+      "source_ids": [
+        "src_0b221c65385bfa89"
+      ]
+    },
+    {
+      "canonical_text": "efficacy among patients receiving hemodialysis is uncertain.<h4>Methods</h4>In a double-blind, randomized, placebo-controlled trial conducted at 26 sites in Canada and Australia, we assigned adult patients receiving maintenance hemodialysis to daily supplementation with fish oil (4 g of n-3 polyunsaturated fatty acids [1.6 g of EPA and 0.8 g of DHA]) or corn-oil placebo.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_32806966b87391c1",
+        "rc_c78fd5e2734eed78",
+        "rc_d7bdaec3f04a9885",
+        "rc_f477cae2b1bd23e6"
+      ],
+      "node_id": "node_59ae121dd45d4c99",
+      "qualifiers": {
+        "dose": "4 g",
+        "effect_size": "44%",
+        "population": "Patients with dialysis-dependent chronic kidney diseas"
+      },
+      "source_ids": [
+        "src_04ab00b75d5634b1",
+        "src_f833cbe30e7ea008"
+      ]
+    },
+    {
+      "canonical_text": "Participants (n = 212) were adults (76.4% female, 59% non-white minority, mean age = 40.8 years) with multiple diet and activity risk behaviors.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_bafd415d99bdd768"
+      ],
+      "node_id": "node_5aba20796b4bc43e",
+      "qualifiers": {
+        "effect_size": "76.4%",
+        "population": "Participants",
+        "timeframe": "40.8 year"
+      },
+      "source_ids": [
+        "src_693cab2709b06515"
+      ]
+    },
+    {
+      "canonical_text": "Only studies including patients at high-risk for CVD who were treated with high-doses of EPA/DHA (>1500 mg/day) showed a statistically significant increase in AF risk with a pooled odds ratio (OR) of 1.48 (95% CI, 1.21-1.81) and an absolute risk difference of 0.8% (0.40-1.1%).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_5ae9be96f930b88b",
+        "rc_a4aba5435971cc6a"
+      ],
+      "node_id": "node_5c82b95df4166cf5",
+      "qualifiers": {
+        "dose": "1500 mg/day",
+        "effect_size": "0.8%",
+        "population": "patients"
+      },
+      "source_ids": [
+        "src_d4d646f80defa82a"
+      ]
+    },
+    {
+      "canonical_text": "Under Scenario 1 (reformulation capping all brands at the 370 mg/100g benchmark), adult daily exposure dropped to 522.55 mg and child exposure to 261.27 mg (41.7% reduction).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_6b1c461e499bcc7f"
+      ],
+      "node_id": "node_63df3938c0f86bc6",
+      "qualifiers": {
+        "dose": "370 mg",
+        "effect_size": "41.7%",
+        "population": "adult"
+      },
+      "source_ids": [
+        "src_d7f0d7ff35a03c21"
+      ]
+    },
+    {
+      "canonical_text": "A 56-year-old woman with end-stage kidney disease due to lupus nephritis, receiving prednisolone (5 mg/day), had been on continuous ambulatory PD (1.5-L exchanges three times daily) for 5 years.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_bc3d094839a99e7d"
+      ],
+      "node_id": "node_644e585f425fe3ea",
+      "qualifiers": {
+        "dose": "5 mg/day",
+        "effect_size": "or 5",
+        "timeframe": "56-year"
+      },
+      "source_ids": [
+        "src_e280d04f178324c7"
+      ]
+    },
+    {
+      "canonical_text": "Secondary endpoints included adherence, metabolic parameters, and clinical outcomes (response rate, progression-free survival [PFS], overall survival [OS]). <h4>Results:</h4> Eight patients (40%) completed 12 months on KD, with a mean duration of 7 months.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_d71729c405c6482e"
+      ],
+      "node_id": "node_64c48fb66c2de8a3",
+      "qualifiers": {
+        "effect_size": "40%",
+        "population": "patients",
+        "timeframe": "12 month"
+      },
+      "source_ids": [
+        "src_99e92de6ef7dab5d"
+      ]
+    },
+    {
+      "canonical_text": "Results from a parallel randomized clinical trial in adults with metabolic syndrome.\n\n<h4>Background</h4>Few studies evaluated the effect of different proportions of dietary plant- and animal-based protein on metabolic syndrome (MetS) and its related biomarkers.<h4>Objective</h4>Considering the effect of various types of dietary sources of protein on metabolic health and inconsistent results, this study sought to examine the impact of partially substituting animal protein with plant protein in the diet on the components of MetS, atherogenic index of plasma, and serum adropin values.<h4>Methods</h4>In this parallel, randomized clinical trial with two arms, 73 participants with MetS were randomly allocated to one of two slightly calorie-restricted intervention diets with different proportions of protein sources, including a plant-based protein diet (70% plant-based protein and 30% animal-based protein) and an animal-based protein diet (30% plant-based protein and 70% animal-based protein) for 10 weeks.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_8ef9d32c31f07af8"
+      ],
+      "node_id": "node_65adbaed4d778220",
+      "qualifiers": {
+        "effect_size": "70%",
+        "population": "adults with metabolic syndrome",
+        "timeframe": "10 week"
+      },
+      "source_ids": [
+        "src_6e10097127276075"
+      ]
+    },
+    {
+      "canonical_text": "Participants consumed either a coffee cherry extract supplement containing 200 mg caffeine and 15 mg polyphenols (CB) or placebo (PLA), before exercising for 30 min on a cycle ergometer at 79 ± 1% V̇O<sub>2max</sub> followed by a 15 min time trial (TT1).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_ed5e132e902b0f8b"
+      ],
+      "node_id": "node_68948985f4c9c498",
+      "qualifiers": {
+        "dose": "200 mg",
+        "effect_size": "or 30",
+        "population": "Participants"
+      },
+      "source_ids": [
+        "src_13a3412ac80f7f2b"
+      ]
+    },
+    {
+      "canonical_text": "Association Between Nutrition, Diet Quality, Dietary Patterns, and Human Health and Diseases.",
+      "claim_type": "correlational",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_132d3e6fbf74b5a3",
+        "rc_68d2af2d5526fca3"
+      ],
+      "node_id": "node_68975ce6a123f84c",
+      "qualifiers": {},
+      "source_ids": [
+        "src_04558bd37a73c043",
+        "src_281801622fc1b04e"
+      ]
+    },
+    {
+      "canonical_text": "KD has gained increasing interest as a strategy to improve glycemic control, reduce body weight, and improve lipid profiles in individuals with obesity and T2DM.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_cc8abe9983713eb5",
+        "rc_cc9ded6ab34f44d6"
+      ],
+      "node_id": "node_6a5cafa9c9c591f5",
+      "qualifiers": {},
+      "source_ids": [
+        "src_6eda629b830e93f9",
+        "src_f3a7091c11e3d8fb"
+      ]
+    },
+    {
+      "canonical_text": "Recommendations for FH individuals have emphasised a low saturated fat, low cholesterol diet to reduce their LDL-C levels.",
+      "claim_type": "normative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_06d8698147d0eb06",
+        "rc_6b9191c96fcae625"
+      ],
+      "node_id": "node_6af1e3a583725c87",
+      "qualifiers": {},
+      "source_ids": [
+        "src_28eece7153469488",
+        "src_cdf11823b5f185c5"
+      ]
+    },
+    {
+      "canonical_text": "Thirty-seven overnight sleep-deprived healthy adults (aged 22-30 years, twenty-one men) completed a computerised traffic-scene-related visual stimulus discrimination task before and 50 min after ingesting 200 mg L-theanine-160 mg caffeine combination or a placebo.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_53387c798726a47a"
+      ],
+      "node_id": "node_6f0f9a4375fd5079",
+      "qualifiers": {
+        "dose": "200 mg",
+        "population": "healthy adults",
+        "timeframe": "30 year"
+      },
+      "source_ids": [
+        "src_d7609c0054c1bfe1"
+      ]
+    },
+    {
+      "canonical_text": "Participants had a mean age of 64.5 years (SD 8.0) and 53 (35%) were female, 82 (55%) were active or former smokers, mean systolic blood pressure was 140 mmHg (SD 16.5), mean diastolic pressure was 86 mmHg (10.5), and median high sensitivity C-reactive protein was 0.97 mg/L (IQR: 0.52-2.05).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_9b67da7d2041cfab"
+      ],
+      "node_id": "node_74b29dd6d78366c7",
+      "qualifiers": {
+        "dose": "0.97 mg",
+        "effect_size": "35%",
+        "population": "Participants",
+        "timeframe": "64.5 year"
+      },
+      "source_ids": [
+        "src_76d9d92208c5e62d"
+      ]
+    },
+    {
+      "canonical_text": "Red and processed meat consumption is extensively linked to chronic disease risk in observational studies, with robust meta-analyses demonstrating significant positive associations for colorectal, breast, endometrial, and lung cancers, type 2 diabetes, cardiovascular disease, and all-cause mortality.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_00530fa24fe97ec8",
+        "rc_14fa134202d25455",
+        "rc_1dd6b46866e3c6eb",
+        "rc_6b745e90e6c09e1c"
+      ],
+      "node_id": "node_7ff71e186696cafe",
+      "qualifiers": {},
+      "source_ids": [
+        "src_773ae8aa44d37b29",
+        "src_9963fbeb95ac8938",
+        "src_e393879172f47110"
+      ]
+    },
+    {
+      "canonical_text": "The primary dietary contrast compared the DASH4D lower sodium diet vs a comparison higher sodium diet.<h4>Results</h4>Of 102 participants, 85 (83.3%) completed all diet periods.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_afc50554e9f86d63"
+      ],
+      "node_id": "node_8029e121da0452c5",
+      "qualifiers": {
+        "comparator": "a comparison higher sodium diet",
+        "effect_size": "83.3%",
+        "population": "participants"
+      },
+      "source_ids": [
+        "src_6e4c1d76c48ba51f"
+      ]
+    },
+    {
+      "canonical_text": "The ketogenic diet (KD), characterized by very low carbohydrate intake, moderate protein intake, and high fat consumption, induces a metabolic state known as ketosis, in which the body switches from glucose to fat as its primary energy source.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_3355554f77f84b0c",
+        "rc_6fe245ea66dc86d4",
+        "rc_e7a2bf33335a9d48"
+      ],
+      "node_id": "node_8051d42c90548d8a",
+      "qualifiers": {},
+      "source_ids": [
+        "src_6eda629b830e93f9",
+        "src_c6335e4f143e5d10",
+        "src_f3a7091c11e3d8fb"
+      ]
+    },
+    {
+      "canonical_text": "Scenario 2 (reformulation to the 250 mg/100g NPM limit) slashed daily exposure by 60.0% across both demographics (adults: 358.91 mg.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_d112feaf8d370412"
+      ],
+      "node_id": "node_81b2689c80997e0c",
+      "qualifiers": {
+        "dose": "250 mg",
+        "effect_size": "60.0%",
+        "population": "adults"
+      },
+      "source_ids": [
+        "src_d7f0d7ff35a03c21"
+      ]
+    },
+    {
+      "canonical_text": "Whereas no clear relationship between caffeine and blood lipids is evident, unfiltered coffee raises low-density lipoprotein cholesterol.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_58c40e16c27eff8d",
+        "rc_7c7823b273ae9d12"
+      ],
+      "node_id": "node_925ae9ac4ea45045",
+      "qualifiers": {},
+      "source_ids": [
+        "src_8c83829dd4800f3b",
+        "src_a7e08776085b9553"
+      ]
+    },
+    {
+      "canonical_text": "Compared to a red meat-based supplemented diet, a plant-based meat supplemented diet led to significantly lower TMAO levels, suggesting that replacing red-meat with a plant-based diet may lead to a more favourable metabolic risk profile.Trial registration: ClinicalTrials.gov Identifier: NCT04510324.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_48ad890ce268fbfb",
+        "rc_73329b68f6aa8a19"
+      ],
+      "node_id": "node_9b97e42bf1d2254b",
+      "qualifiers": {
+        "comparator": "a red meat-based supplemented diet"
+      },
+      "source_ids": [
+        "src_77e52ba2a8fef957",
+        "src_bd4a540fa58f27d2"
+      ]
+    },
+    {
+      "canonical_text": "The Low-Fat, High-Sodium Paradox: A Nutritional Analysis of Commercial Fat Spreads and Cardiovascular Risk Alignment in Nigeria\n\n<title>Abstract</title>  <p>  <bold>Background</bold>  Cardiovascular diseases (CVDs), driven heavily by hypertension, are rising rapidly in Sub-Saharan Africa.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_3d84b82786c56e24",
+        "rc_e1153b0a8a9ec4d8"
+      ],
+      "node_id": "node_9d8cd2d188ba788e",
+      "qualifiers": {},
+      "source_ids": [
+        "src_d7f0d7ff35a03c21",
+        "src_d9617900a5419bb9"
+      ]
+    },
+    {
+      "canonical_text": "Their consumption has increased markedly over recent decades, paralleling global efforts to reduce added sugar intake and combat obesity and diabetes.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_f2eb2f97272b6589",
+        "rc_f9026c6fce591b26"
+      ],
+      "node_id": "node_b0cfb1c875ff533d",
+      "qualifiers": {},
+      "source_ids": [
+        "src_0ab4be3ec5ba1636",
+        "src_3fb462d4945a1f19"
+      ]
+    },
+    {
+      "canonical_text": "Mensah-style risk modeling predicts that mandatory reformulation to 35 g/100 g could generate an absolute 4.1% reduction in total plasma cholesterol and a subsequent 11.2% reduction in combined ischemic event incidence over a 10-year horizon (scenario 1), a Dabel baseline of 21 g/100 g could generate a subsequent 23.0% reduction in combined ischemic event (Scenerio 2), a combined strategy that pairs composition caps with a volumetric phase-down to 15.0 g/day could generate 26.4% reduction (Scenario 3) and a combined strategy that pairs Dasel baseline with a volumetric phase-down to 15.0 g/day yields a massive 9.8% drop in serum total cholesterol and a subsequent  <bold>31.3% reduction in relative risk</bold>  for combined ischemic events.  <bold>Conclusions & Policy Recommendations:</bold>  Uncapped SFA density in refined palm oleins represents a severe, unmonitored cardiovascular threat.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_023ff0e1525e37fa"
+      ],
+      "node_id": "node_b31d4b8dd062a636",
+      "qualifiers": {
+        "dose": "35 g",
+        "effect_size": "4.1%",
+        "population": "Men",
+        "timeframe": "10-year"
+      },
+      "source_ids": [
+        "src_992dec0bddf74208"
+      ]
+    },
+    {
+      "canonical_text": "Forty participants (mean age 69 years, 50% women) were randomly assigned to receive an algae-oil omega-3 supplementation (1397 mg docosahexaenoic acid, 749 mg eicosapentaenoic acid) or no supplementation for 8 weeks.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_322fa1038b18e842"
+      ],
+      "node_id": "node_b7bcf007d363a1a6",
+      "qualifiers": {
+        "dose": "1397 mg",
+        "effect_size": "50%",
+        "population": "participants",
+        "timeframe": "69 year"
+      },
+      "source_ids": [
+        "src_25e1dd5d29f75da6"
+      ]
+    },
+    {
+      "canonical_text": "however, the underlying biological mechanisms remain poorly understood.",
+      "claim_type": "definitional",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_a110958e8435b6ff",
+        "rc_e24fe2dd91f6c08a"
+      ],
+      "node_id": "node_bead7b371828b8f8",
+      "qualifiers": {},
+      "source_ids": [
+        "src_3199715b0f3a3a9f",
+        "src_ad837d66e33a1cb5"
+      ]
+    },
+    {
+      "canonical_text": "Participants received 1.1 g/d ω-3 FAs through either krill oil (n = 36) or fish oil (n = 36) for 12 wk.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_e1481b15bcfecd48",
+        "rc_ed15ef82643daa4c"
+      ],
+      "node_id": "node_c19b151a65e9f9e7",
+      "qualifiers": {
+        "comparator": "fish oil",
+        "dose": "1.1 g/d",
+        "effect_size": "or 12",
+        "population": "Participants"
+      },
+      "source_ids": [
+        "src_a76a7ad05f2ca14e"
+      ]
+    },
+    {
+      "canonical_text": "Eligible patients were randomized 1:1 to colchicine 0.5 mg daily or placebo and treated for 6 months.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_77e3c01d5e39efb2"
+      ],
+      "node_id": "node_dfc40ae262fdcb06",
+      "qualifiers": {
+        "dose": "0.5 mg",
+        "effect_size": "or 6",
+        "population": "patients",
+        "timeframe": "6 month"
+      },
+      "source_ids": [
+        "src_76d9d92208c5e62d"
+      ]
+    },
+    {
+      "canonical_text": "N-3 Polyunsaturated Fatty Acids Ameliorate Post-infarction Cardiac Dysfunction Through Modulation Of Adiponectin-Ceramide Metabolism\n\n<h4>Objective: </h4> To determine whether marine-derived n-3 polyunsaturated fatty acids (PUFAs) improve post-myocardial infarction (MI) cardiac dysfunction by modulating the adiponectin-ceramide metabolic axis, and to assess potential form-specific differences between triglyceride-based (fish oil) and phospholipid-based (krill oil) n-3 PUFAs.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_1bb4e7195316c6c4",
+        "rc_1e5a0d20b856982d"
+      ],
+      "node_id": "node_e2f6425a0f8f883a",
+      "qualifiers": {},
+      "source_ids": [
+        "src_084d5a7551ef9759",
+        "src_ad837d66e33a1cb5"
+      ]
+    },
+    {
+      "canonical_text": "However, there is currently no data on its effectiveness for patients with recurrent weight gain (RWG) after metabolic bariatric surgery (MBS).<h4>Methods</h4>A randomized non-inferiority, short-term, pilot feasibility trial was conducted to evaluate the effectiveness of 5:2 intermittent fasting (IF) (75% caloric restriction on two days per week) compared with continuous caloric restriction (CCR) (25% divided into three meals) over 12 weeks, in patients with RWG who had undergone MBS.<h4>Results</h4>Twenty patients were included (mean age 53 ± 9.5 years, body mass index 32.4 ± 3.5 kg/m<sup>2</sup>).",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_f101ae2df90925fd"
+      ],
+      "node_id": "node_e6cdcb21b1d5e160",
+      "qualifiers": {
+        "comparator": "continuous caloric restriction",
+        "effect_size": "75%",
+        "population": "patients with recurrent weight gain",
+        "timeframe": "12 week"
+      },
+      "source_ids": [
+        "src_22bc7c05991c1120"
+      ]
+    },
+    {
+      "canonical_text": "If validated, omega-3 PUFA therapy could represent a long-needed advance for improving cardiovascular outcomes in haemodialysis patients.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_123b4ed594e941c7",
+        "rc_4c5df4a4ea98e3d4"
+      ],
+      "node_id": "node_e70cb9907ebab97c",
+      "qualifiers": {
+        "population": "patients"
+      },
+      "source_ids": [
+        "src_04ab00b75d5634b1",
+        "src_3617068adabfb758"
+      ]
+    },
+    {
+      "canonical_text": "Participants consumed 4,560 mg/day of the test oil (600 mg EPA, 260 mg DHA) for 8 weeks.",
+      "claim_type": "quantitative",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_21871dbfc3f5e876"
+      ],
+      "node_id": "node_f9f842a4c1eb31db",
+      "qualifiers": {
+        "dose": "4,560 mg/day",
+        "effect_size": "or 8",
+        "population": "Participants",
+        "timeframe": "8 week"
+      },
+      "source_ids": [
+        "src_c3cb5909b337b6ce"
+      ]
+    },
+    {
+      "canonical_text": "Intermittent Fasting: Myths, Fakes and Truth on this Dietary Regimen Approach\n\nIntermittent fasting (IF) has been indicated as a valuable alternative to the classical caloric restriction dietary regimen for lowering body weight and preventing obesity-related complications such as metabolic syndrome and type II diabetes.",
+      "claim_type": "causal",
+      "cluster_confidence": 0.6,
+      "member_raw_claim_ids": [
+        "rc_1207d31919497fc1",
+        "rc_147eb083da30de0b",
+        "rc_9e51bed10334fa97"
+      ],
+      "node_id": "node_fd7654acd9442157",
+      "qualifiers": {},
+      "source_ids": [
+        "src_83b867fc02f68896",
+        "src_f2a0210599a24abc",
+        "src_fd71e0a87da6e871"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "metadata": {
+        "cited_by_count": 6,
+        "date_precision": "year",
+        "doi": "10.3390/nu17030446",
+        "europepmc_source": "MED",
+        "ext_id": "39940304",
+        "ingest_tier": "editorial",
+        "is_open_access": true,
+        "pub_types": [
+          "Editorial"
+        ],
+        "topic": "eggs_cholesterol"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_04558bd37a73c043",
+      "source_type": "other",
+      "title": "Association of Dietary Intake with Chronic Disease and Human Health.",
+      "uri": "https://doi.org/10.3390/nu17030446"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1080/14796678.2026.2645005",
+        "europepmc_source": "MED",
+        "ext_id": "41851014",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_04ab00b75d5634b1",
+      "source_type": "peer_reviewed",
+      "title": "Omega-3 polyunsaturated fatty acid exposure and cardiovascular outcomes in dialysis: a systematic review and meta-analysis.",
+      "uri": "https://doi.org/10.1080/14796678.2026.2645005"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.64898/2026.04.13.718333",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1215157",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_084d5a7551ef9759",
+      "source_type": "preprint",
+      "title": "N-3 Polyunsaturated Fatty Acids Ameliorate Post-infarction Cardiac Dysfunction Through Modulation Of Adiponectin-Ceramide Metabolism",
+      "uri": "https://doi.org/10.64898/2026.04.13.718333"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/nu18111814",
+        "europepmc_source": "MED",
+        "ext_id": "42280457",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_09d8880761b22bdd",
+      "source_type": "peer_reviewed",
+      "title": "Effect of Dietary Linoleic Acid Intake on Eicosapentaenoic Acid Status and Lipoxygenase-Mediated Oxylipin Biosynthesis in Healthy Adults: A Randomized Controlled Trial.",
+      "uri": "https://doi.org/10.3390/nu18111814"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/medicina62061138",
+        "europepmc_source": "MED",
+        "ext_id": "42356152",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": false,
+        "pub_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "sweeteners"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_0ab4be3ec5ba1636",
+      "source_type": "peer_reviewed",
+      "title": "Synthetic Sweeteners and Human Health: An Overview of Health Risks, Vulnerable Populations, and Effects on Key Biological Systems.",
+      "uri": "https://doi.org/10.3390/medicina62061138"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1186/s40337-025-01392-x",
+        "europepmc_source": "MED",
+        "ext_id": "41024312",
+        "ingest_tier": "letter",
+        "is_open_access": true,
+        "pub_types": [
+          "Letter"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_0b221c65385bfa89",
+      "source_type": "other",
+      "title": "Dietary assessment methodologies in eating disorders: a pilot comparative validation study exploring the diet history method.",
+      "uri": "https://doi.org/10.1186/s40337-025-01392-x"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1080/15502783.2026.2682323",
+        "europepmc_source": "MED",
+        "ext_id": "42234539",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_13a3412ac80f7f2b",
+      "source_type": "peer_reviewed",
+      "title": "An extract from whole &lt;i&gt;Coffea arabica&lt;/i&gt; coffee cherry improves time trial performance, but not muscle glycogen resynthesis, in trained cyclists.",
+      "uri": "https://doi.org/10.1080/15502783.2026.2682323"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 1,
+        "date_precision": "year",
+        "doi": "10.1186/s12986-025-01025-9",
+        "europepmc_source": "MED",
+        "ext_id": "41131501",
+        "ingest_tier": "letter",
+        "is_open_access": true,
+        "pub_types": [
+          "Letter"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_169e1170347620f2",
+      "source_type": "other",
+      "title": "Effect of combined exercise and nutrition on bone density in postmenopausal women-a systematic review and meta-analysis.",
+      "uri": "https://doi.org/10.1186/s12986-025-01025-9"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1016/j.clnesp.2026.103316",
+        "europepmc_source": "MED",
+        "ext_id": "42092517",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Comparative Study",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_22bc7c05991c1120",
+      "source_type": "peer_reviewed",
+      "title": "The effectiveness of 5:2 intermittent fasting compared with continuous caloric restriction in the treatment of recurrent weight gain after metabolic bariatric surgery: A non-inferiority, short-term, pilot feasibility study.",
+      "uri": "https://doi.org/10.1016/j.clnesp.2026.103316"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1016/j.nutres.2026.03.001",
+        "europepmc_source": "MED",
+        "ext_id": "41934732",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_25e1dd5d29f75da6",
+      "source_type": "peer_reviewed",
+      "title": "Secondary analysis of omega-3 supplementation: Alteration of lipid mediators and inflammation in older adults engaged in a home-based and vibration exercise program.",
+      "uri": "https://doi.org/10.1016/j.nutres.2026.03.001"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 2,
+        "date_precision": "year",
+        "doi": "10.3390/nu17010003",
+        "europepmc_source": "MED",
+        "ext_id": "39796437",
+        "ingest_tier": "editorial",
+        "is_open_access": true,
+        "pub_types": [
+          "Introductory Journal Article",
+          "Editorial"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2024-01-01",
+      "publisher": null,
+      "source_id": "src_281801622fc1b04e",
+      "source_type": "other",
+      "title": "Association Between Nutrition, Diet Quality, Dietary Patterns, and Human Health and Diseases.",
+      "uri": "https://doi.org/10.3390/nu17010003"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 21,
+        "date_precision": "year",
+        "doi": "10.1136/bmjebm-2020-111412",
+        "europepmc_source": "MED",
+        "ext_id": "32631832",
+        "ingest_tier": "comment",
+        "is_open_access": true,
+        "pub_types": [
+          "Comment",
+          "other",
+          "Journal Article"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2021-01-01",
+      "publisher": null,
+      "source_id": "src_28eece7153469488",
+      "source_type": "other",
+      "title": "Dietary Recommendations for Familial Hypercholesterolaemia: an Evidence-Free Zone.",
+      "uri": "https://doi.org/10.1136/bmjebm-2020-111412"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/nu18132096",
+        "europepmc_source": "MED",
+        "ext_id": "42451100",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": false,
+        "pub_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_2ffb099dace54518",
+      "source_type": "peer_reviewed",
+      "title": "The Effects of Time-Restricted Eating in Women with Polyendocrine Metabolic Ovarian Syndrome: A Systematic Review and Meta-Analysis.",
+      "uri": "https://doi.org/10.3390/nu18132096"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1007/s00394-026-03913-z",
+        "europepmc_source": "MED",
+        "ext_id": "41697370",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_3199715b0f3a3a9f",
+      "source_type": "peer_reviewed",
+      "title": "Immune modulation in response to coffee intake: a pilot study.",
+      "uri": "https://doi.org/10.1007/s00394-026-03913-z"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1093/ckj/sfag168",
+        "europepmc_source": "MED",
+        "ext_id": "42293365",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_3617068adabfb758",
+      "source_type": "peer_reviewed",
+      "title": "Fish oil supplements in patients with chronic kidney disease.",
+      "uri": "https://doi.org/10.1093/ckj/sfag168"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/nu17243866",
+        "europepmc_source": "MED",
+        "ext_id": "41470812",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "review-article",
+          "Journal Article"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_36336c51802be832",
+      "source_type": "peer_reviewed",
+      "title": "Effects of Combined Exercise and Calcium/Vitamin D Supplementation on Bone Mineral Density in Postmenopausal Women: A Systematic Review and Meta-Analysis.",
+      "uri": "https://doi.org/10.3390/nu17243866"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.25122/jml-2025-0135",
+        "europepmc_source": "MED",
+        "ext_id": "41815847",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "Meta-Analysis",
+          "Systematic Review",
+          "review-article",
+          "Journal Article"
+        ],
+        "topic": "sweeteners"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_3fb462d4945a1f19",
+      "source_type": "peer_reviewed",
+      "title": "Artificial sweeteners and their implications for patients with diabetes: a systematic review and meta-analysis.",
+      "uri": "https://doi.org/10.25122/jml-2025-0135"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/nu18132053",
+        "europepmc_source": "MED",
+        "ext_id": "42451057",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_41eab4532ea41371",
+      "source_type": "peer_reviewed",
+      "title": "Changes in Resting Energy Expenditure in Response to Different Dietary Patterns: A Randomized Clinical Trial Exploratory Sub-Analysis.",
+      "uri": "https://doi.org/10.3390/nu18132053"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1186/s12906-026-05245-1",
+        "europepmc_source": "MED",
+        "ext_id": "41514392",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_4913fe61c5ddbdd9",
+      "source_type": "peer_reviewed",
+      "title": "Efficacy of phospholipid-bound omega-3 versus standard omega-3 in patients with hypertriglyceridemia: a randomized clinical trial.",
+      "uri": "https://doi.org/10.1186/s12906-026-05245-1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.20944/preprints202607.1643.v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1284593",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_5608d998c2133314",
+      "source_type": "preprint",
+      "title": "Synergistic Effects of Combined Resistance Exercise and Vitamin D Supplementation on Cardiometabolic Profiles and Functional Capacities in Elderly Women with Type 2 Diabetes",
+      "uri": "https://doi.org/10.20944/preprints202607.1643.v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1097/md.0000000000049931",
+        "europepmc_source": "MED",
+        "ext_id": "42499083",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_58f892e7cb1e62a5",
+      "source_type": "peer_reviewed",
+      "title": "Effect of vitamin D supplementation on clinical outcomes of patients with Parkinson disease: A randomized controlled study.",
+      "uri": "https://doi.org/10.1097/md.0000000000049931"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1371/journal.pone.0343397",
+        "europepmc_source": "MED",
+        "ext_id": "41770781",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_693cab2709b06515",
+      "source_type": "peer_reviewed",
+      "title": "Behavior change intervention targeting physical activity and diet improves stress and sleep.",
+      "uri": "https://doi.org/10.1371/journal.pone.0343397"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 2,
+        "date_precision": "year",
+        "doi": "10.1016/j.clnu.2025.08.033",
+        "europepmc_source": "MED",
+        "ext_id": "40945487",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_6c5282ac962e6aff",
+      "source_type": "peer_reviewed",
+      "title": "Alternate-day fasting elicits larger changes in fat mass than time-restricted eating in adults without obesity - A randomized clinical trial.",
+      "uri": "https://doi.org/10.1016/j.clnu.2025.08.033"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 1,
+        "date_precision": "year",
+        "doi": "10.1038/s41387-025-00401-x",
+        "europepmc_source": "MED",
+        "ext_id": "41145476",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_6e10097127276075",
+      "source_type": "peer_reviewed",
+      "title": "Does partial replacement of animal protein with plant protein in the diet affect components of metabolic syndrome, adropin levels, and the atherogenic index of plasma? Results from a parallel randomized clinical trial in adults with metabolic syndrome.",
+      "uri": "https://doi.org/10.1038/s41387-025-00401-x"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 5,
+        "date_precision": "year",
+        "doi": "10.1001/jamainternmed.2025.1580",
+        "europepmc_source": "MED",
+        "ext_id": "40489102",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "topic": "sodium"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_6e4c1d76c48ba51f",
+      "source_type": "peer_reviewed",
+      "title": "Dietary Patterns, Sodium Reduction, and Blood Pressure in Type 2 Diabetes: The DASH4D Randomized Clinical Trial.",
+      "uri": "https://doi.org/10.1001/jamainternmed.2025.1580"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.20944/preprints202605.0562.v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1188024",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "low_carb"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_6eda629b830e93f9",
+      "source_type": "preprint",
+      "title": "Ketogenic Diet in Obesity and Diabetes",
+      "uri": "https://doi.org/10.20944/preprints202605.0562.v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 66,
+        "date_precision": "year",
+        "doi": "10.1093/eurheartj/ehad615",
+        "europepmc_source": "MED",
+        "ext_id": "37723974",
+        "ingest_tier": "comment",
+        "is_open_access": true,
+        "pub_types": [
+          "Comment",
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2023-01-01",
+      "publisher": null,
+      "source_id": "src_72d72b40c531cbf2",
+      "source_type": "other",
+      "title": "Acquired risk factors and incident atrial fibrillation according to age and genetic predisposition.",
+      "uri": "https://doi.org/10.1093/eurheartj/ehad615"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1111/jch.70296",
+        "europepmc_source": "MED",
+        "ext_id": "42210033",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "methods-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_76d9d92208c5e62d",
+      "source_type": "peer_reviewed",
+      "title": "A Randomized Trial to Investigate the Effects of Low-Dose Colchicine in Patients with Hypertension: Rationale and Design of the COlchicine and HypERtENsion Trial (COHERENT).",
+      "uri": "https://doi.org/10.1111/jch.70296"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 5,
+        "date_precision": "year",
+        "doi": "10.1016/j.tjnut.2025.08.030",
+        "europepmc_source": "MED",
+        "ext_id": "40914511",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": false,
+        "pub_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "red_meat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_773ae8aa44d37b29",
+      "source_type": "peer_reviewed",
+      "title": "Processed Meat Health Risks: Pathways and Dietary Solutions.",
+      "uri": "https://doi.org/10.1016/j.tjnut.2025.08.030"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 2,
+        "date_precision": "year",
+        "doi": "10.1007/s13668-025-00704-6",
+        "europepmc_source": "MED",
+        "ext_id": "41129036",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_77e52ba2a8fef957",
+      "source_type": "peer_reviewed",
+      "title": "Ultra-processed Plant Foods: Are They Worse than their Unprocessed Animal-Based Counterparts?",
+      "uri": "https://doi.org/10.1007/s13668-025-00704-6"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.20944/preprints202405.1820.v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR859237",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2024-01-01",
+      "publisher": null,
+      "source_id": "src_83b867fc02f68896",
+      "source_type": "preprint",
+      "title": "Intermittent Fasting: Myths, Fakes and Truth on this Dietary Regimen Approach",
+      "uri": "https://doi.org/10.20944/preprints202405.1820.v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1186/s40001-026-04089-2",
+        "europepmc_source": "MED",
+        "ext_id": "41782071",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": false,
+        "pub_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_8c83829dd4800f3b",
+      "source_type": "peer_reviewed",
+      "title": "Caffeine as a cardiovascular protective agent: a comprehensive review of mechanisms and outcomes.",
+      "uri": "https://doi.org/10.1186/s40001-026-04089-2"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 33,
+        "date_precision": "year",
+        "doi": "10.1111/j.1463-1326.2012.01668.x",
+        "europepmc_source": "MED",
+        "ext_id": "22831182",
+        "ingest_tier": "letter",
+        "is_open_access": false,
+        "pub_types": [
+          "Letter",
+          "Comparative Study",
+          "research-article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "topic": "low_carb"
+      },
+      "published_at": "2013-01-01",
+      "publisher": null,
+      "source_id": "src_8da3c629077c6d3f",
+      "source_type": "other",
+      "title": "Adherence to a low-fat vs. low-carbohydrate diet differs by insulin resistance status.",
+      "uri": "https://doi.org/10.1111/j.1463-1326.2012.01668.x"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1007/s11695-026-08707-0",
+        "europepmc_source": "MED",
+        "ext_id": "42045759",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_94e588ea50e8ce0f",
+      "source_type": "peer_reviewed",
+      "title": "Effects of Time-Restricted Eating With Calorie Restriction Versus Calorie Restriction on Health Outcomes in Patients With Weight Regain Post-Sleeve Surgery: A Randomized Controlled Trial.",
+      "uri": "https://doi.org/10.1007/s11695-026-08707-0"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.21203/rs.3.rs-10316690/v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1277966",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_992dec0bddf74208",
+      "source_type": "preprint",
+      "title": "Beyond Trans Fats: Operationalizing Codex NRV-NCD Standard and Comparative Predictive Cardiovascular Risk Modeling for Refined Palm Olein Policy in Nigeria",
+      "uri": "https://doi.org/10.21203/rs.3.rs-10316690/v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1038/s41598-025-31410-6",
+        "europepmc_source": "MED",
+        "ext_id": "41361349",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "red_meat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_9963fbeb95ac8938",
+      "source_type": "peer_reviewed",
+      "title": "Effects of meat-based, meat-based with α-tocopherol, and pesco-vegetarian diets on biomarkers associated with colorectal cancer risk: a randomized behavioral intervention trial.",
+      "uri": "https://doi.org/10.1038/s41598-025-31410-6"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.21203/rs.3.rs-8927906/v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1159985",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "low_carb"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_99e92de6ef7dab5d",
+      "source_type": "preprint",
+      "title": "Feasibility and Safety of a Ketogenic Diet During Systemic Therapy for Metastatic Renal Cell Carcinoma: Results From the Cetorein Pilot Study",
+      "uri": "https://doi.org/10.21203/rs.3.rs-8927906/v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1136/rmdopen-2025-006615",
+        "europepmc_source": "MED",
+        "ext_id": "42097691",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "Meta-Analysis",
+          "research-article",
+          "Systematic Review",
+          "Journal Article"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_9e9215b86c346bde",
+      "source_type": "peer_reviewed",
+      "title": "Changes in bone mineral density and fractures during 2 years of low-dose glucocorticoid treatment for rheumatoid arthritis: a systematic literature review and individual participant data meta-analysis.",
+      "uri": "https://doi.org/10.1136/rmdopen-2025-006615"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1186/s12944-026-02909-2",
+        "europepmc_source": "MED",
+        "ext_id": "41742272",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "eggs_cholesterol"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_a0e7e1e6feb83a17",
+      "source_type": "peer_reviewed",
+      "title": "Association between egg-derived phosphatidylcholine intake and trimethylamine N-oxide in healthy middle-aged and older adults.",
+      "uri": "https://doi.org/10.1186/s12944-026-02909-2"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1101/2025.07.16.665145",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1052229",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "eggs_cholesterol"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_a425d8203b4f467a",
+      "source_type": "preprint",
+      "title": "Gut microbes mediate the synergistic effects of dietary cholesterol and saturated fat in driving fibrosing MASH",
+      "uri": "https://doi.org/10.1101/2025.07.16.665145"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1016/j.ajcnut.2026.101346",
+        "europepmc_source": "MED",
+        "ext_id": "42144109",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_a76a7ad05f2ca14e",
+      "source_type": "peer_reviewed",
+      "title": "Krill oil increases plasma omega-3 fatty acids more than fish oil in healthy adults: a double-blind randomized controlled trial.",
+      "uri": "https://doi.org/10.1016/j.ajcnut.2026.101346"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1161/cir.0000000000001454",
+        "europepmc_source": "MED",
+        "ext_id": "42473796",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": false,
+        "pub_types": [
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_a7e08776085b9553",
+      "source_type": "peer_reviewed",
+      "title": "Caffeine and Cardiovascular Disease: A Scientific Statement From the American Heart Association.",
+      "uri": "https://doi.org/10.1161/cir.0000000000001454"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 61,
+        "date_precision": "year",
+        "doi": "10.1089/ars.2014.5888",
+        "europepmc_source": "MED",
+        "ext_id": "24597798",
+        "ingest_tier": "news",
+        "is_open_access": false,
+        "pub_types": [
+          "news",
+          "Research Support, Non-U.S. Gov't",
+          "Randomized Controlled Trial",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2014-01-01",
+      "publisher": null,
+      "source_id": "src_ad837d66e33a1cb5",
+      "source_type": "news",
+      "title": "Do fish oil omega-3 fatty acids enhance antioxidant capacity and mitochondrial fatty acid oxidation in human atrial myocardium via PPARγ activation?",
+      "uri": "https://doi.org/10.1089/ars.2014.5888"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/curroncol33040222",
+        "europepmc_source": "MED",
+        "ext_id": "42041741",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "red_meat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_ae665fbbc1c72c9f",
+      "source_type": "peer_reviewed",
+      "title": "Protective Effects of Plant-Based Diets Against Colorectal Carcinogenesis via Modulation of Key Cellular and Molecular Mechanisms: A Comprehensive Review of Evidence.",
+      "uri": "https://doi.org/10.3390/curroncol33040222"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 20,
+        "date_precision": "year",
+        "doi": "10.3748/wjg.v31.i5.98629",
+        "europepmc_source": "MED",
+        "ext_id": "39926213",
+        "ingest_tier": "letter",
+        "is_open_access": true,
+        "pub_types": [
+          "letter",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "red_meat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_b83639c8a12fffa2",
+      "source_type": "other",
+      "title": "Risk factors, prevention and screening of colorectal cancer: A rising problem.",
+      "uri": "https://doi.org/10.3748/wjg.v31.i5.98629"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 4,
+        "date_precision": "year",
+        "doi": "10.1016/j.ajcnut.2025.05.001",
+        "europepmc_source": "MED",
+        "ext_id": "40339906",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Research Support, Non-U.S. Gov't",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "eggs_cholesterol"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_bbd6df22da8a6e45",
+      "source_type": "peer_reviewed",
+      "title": "Impact of dietary cholesterol from eggs and saturated fat on LDL cholesterol levels: a randomized cross-over study.",
+      "uri": "https://doi.org/10.1016/j.ajcnut.2025.05.001"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1038/s41598-026-41165-3",
+        "europepmc_source": "MED",
+        "ext_id": "41813762",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "red_meat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_bd4a540fa58f27d2",
+      "source_type": "peer_reviewed",
+      "title": "Processed plant-based meat-supplemented diet versus red meat-based supplemented diet randomized cross-over trial Finding Optimal Oral Diet-1 (FOOD-1) trial.",
+      "uri": "https://doi.org/10.1038/s41598-026-41165-3"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1080/15502783.2026.2658774",
+        "europepmc_source": "MED",
+        "ext_id": "41992745",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_c3cb5909b337b6ce",
+      "source_type": "peer_reviewed",
+      "title": "Effects of eight weeks of eicosapentaenoic acid and medium-chain triacylglycerol structured lipid intake on EPA/AA ratio and muscle performance in young men.",
+      "uri": "https://doi.org/10.1080/15502783.2026.2658774"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.64898/2026.04.23.720368",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1209709",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "low_carb"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_c6335e4f143e5d10",
+      "source_type": "preprint",
+      "title": "Macronutrient Composition and Genetic Background Determine the Response to a Ketogenic Diet",
+      "uri": "https://doi.org/10.64898/2026.04.23.720368"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.64898/2026.06.29.26356854",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1271676",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_cdf11823b5f185c5",
+      "source_type": "preprint",
+      "title": "Association between saturated fat intake and low-density lipoprotein cholesterol across the genetic spectrum: Results from the Women's Health Initiative",
+      "uri": "https://doi.org/10.64898/2026.06.29.26356854"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.64898/2025.12.14.25342167",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1246055",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_d4d646f80defa82a",
+      "source_type": "preprint",
+      "title": "Effects of Omega-3 Fatty Acid Treatment on Risk for Atrial Fibrillation: An Updated Meta-Analysis of 34 Trials including 114,326 Individuals",
+      "uri": "https://doi.org/10.64898/2025.12.14.25342167"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1017/s0007114525104169",
+        "europepmc_source": "MED",
+        "ext_id": "40789769",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "coffee"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_d7609c0054c1bfe1",
+      "source_type": "peer_reviewed",
+      "title": "High-dose L-theanine-caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study.",
+      "uri": "https://doi.org/10.1017/s0007114525104169"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.21203/rs.3.rs-10371488/v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1280033",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "sodium"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_d7f0d7ff35a03c21",
+      "source_type": "preprint",
+      "title": "Modeling the Public Health Impact of Sodium Reduction in Nigerian Bread: An Intake Assessment and Risk Reduction Simulation Analysis",
+      "uri": "https://doi.org/10.21203/rs.3.rs-10371488/v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.21203/rs.3.rs-10223212/v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1273560",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_d9617900a5419bb9",
+      "source_type": "preprint",
+      "title": "The Low-Fat, High-Sodium Paradox: A Nutritional Analysis of Commercial Fat Spreads and Cardiovascular Risk Alignment in Nigeria",
+      "uri": "https://doi.org/10.21203/rs.3.rs-10223212/v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1007/s13730-026-01142-1",
+        "europepmc_source": "MED",
+        "ext_id": "42377652",
+        "ingest_tier": "letter",
+        "is_open_access": false,
+        "pub_types": [
+          "Letter",
+          "Journal Article",
+          "Case Reports"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_e280d04f178324c7",
+      "source_type": "other",
+      "title": "Denosumab increased bone mineral density but caused marked serum calcium fluctuations in a patient undergoing peritoneal dialysis.",
+      "uri": "https://doi.org/10.1007/s13730-026-01142-1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1016/j.fochx.2025.103211",
+        "europepmc_source": "MED",
+        "ext_id": "41235057",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_e393879172f47110",
+      "source_type": "peer_reviewed",
+      "title": "Red meat vs. white meat: A comparative analysis of histological characteristics, nutritional profiles, and health implications.",
+      "uri": "https://doi.org/10.1016/j.fochx.2025.103211"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/nu18060948",
+        "europepmc_source": "MED",
+        "ext_id": "41901122",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": true,
+        "pub_types": [
+          "research-article",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "sweeteners"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_e43a3d4577d09d77",
+      "source_type": "peer_reviewed",
+      "title": "Acute and Prolonged Effects of Sweeteners and Sweetness Enhancers on Postprandial Appetite Sensations, Palatability, and Ad Libitum Energy Intake in Humans: A SWEET Sub-Study.",
+      "uri": "https://doi.org/10.3390/nu18060948"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 3,
+        "date_precision": "year",
+        "doi": "10.3390/ijms26010326",
+        "europepmc_source": "MED",
+        "ext_id": "39796182",
+        "ingest_tier": "editorial",
+        "is_open_access": true,
+        "pub_types": [
+          "Introductory Journal Article",
+          "Editorial"
+        ],
+        "topic": "saturated_fat"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_ec3e201ad4c549eb",
+      "source_type": "other",
+      "title": "Exploring Molecular Mechanisms of Liver Fibrosis.",
+      "uri": "https://doi.org/10.3390/ijms26010326"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.3390/nu18091344",
+        "europepmc_source": "MED",
+        "ext_id": "42123946",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_f2a0210599a24abc",
+      "source_type": "peer_reviewed",
+      "title": "Sexual Dimorphism and Menopausal Transition: A Narrative Review of the Metabolic and Physical Effects of Intermittent Fasting.",
+      "uri": "https://doi.org/10.3390/nu18091344"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 2,
+        "date_precision": "year",
+        "doi": "10.3390/nu18030397",
+        "europepmc_source": "MED",
+        "ext_id": "41683221",
+        "ingest_tier": "peer_reviewed_review",
+        "is_open_access": true,
+        "pub_types": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ],
+        "topic": "low_carb"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_f3a7091c11e3d8fb",
+      "source_type": "peer_reviewed",
+      "title": "The Ketogenic Diet in Type 2 Diabetes and Obesity: A Narrative Review of Clinical Evidence.",
+      "uri": "https://doi.org/10.3390/nu18030397"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 20,
+        "date_precision": "year",
+        "doi": "10.1056/nejmoa2513032",
+        "europepmc_source": "MED",
+        "ext_id": "41201837",
+        "ingest_tier": "peer_reviewed_trial",
+        "is_open_access": false,
+        "pub_types": [
+          "Multicenter Study",
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "topic": "omega3"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_f833cbe30e7ea008",
+      "source_type": "peer_reviewed",
+      "title": "Fish-Oil Supplementation and Cardiovascular Events in Patients Receiving Hemodialysis.",
+      "uri": "https://doi.org/10.1056/nejmoa2513032"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.21203/rs.3.rs-9974949/v1",
+        "europepmc_source": "PPR",
+        "ext_id": "PPR1261378",
+        "ingest_tier": "preprint",
+        "is_open_access": false,
+        "pub_types": [
+          "Preprint"
+        ],
+        "topic": "vitamin_d"
+      },
+      "published_at": "2026-01-01",
+      "publisher": null,
+      "source_id": "src_fb568ad805f9c00c",
+      "source_type": "preprint",
+      "title": "Are vegan women at a disadvantage regarding bone mineral density during peak bone mass acquisition? Findings from the BELIEVE (Bone mEtabolism Legacy In fEmale Vegetarians) study",
+      "uri": "https://doi.org/10.21203/rs.3.rs-9974949/v1"
+    },
+    {
+      "metadata": {
+        "cited_by_count": 0,
+        "date_precision": "year",
+        "doi": "10.1016/j.celrep.2025.115244",
+        "europepmc_source": "MED",
+        "ext_id": "39827462",
+        "ingest_tier": "comment",
+        "is_open_access": false,
+        "pub_types": [
+          "Comment",
+          "Journal Article"
+        ],
+        "topic": "intermittent_fasting"
+      },
+      "published_at": "2025-01-01",
+      "publisher": null,
+      "source_id": "src_fd71e0a87da6e871",
+      "source_type": "other",
+      "title": "The adult table: Chronic intermittent fasting improves β cell health only in adults.",
+      "uri": "https://doi.org/10.1016/j.celrep.2025.115244"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "clustering": {
+    "bcubed_f1": 0.2128,
+    "bcubed_precision": 0.1562,
+    "bcubed_recall": 0.3333,
+    "by_stratum": {
+      "high_sim": {
+        "bcubed_f1": 0.2759,
+        "bcubed_precision": 0.2,
+        "bcubed_recall": 0.4444,
+        "over_merge_rate": 0.2623,
+        "pairs": 70,
+        "same_pairs": 9
+      },
+      "mid_sim": {
+        "bcubed_f1": 0.0,
+        "bcubed_precision": 0.0,
+        "bcubed_recall": 0.0,
+        "over_merge_rate": 0.0263,
+        "pairs": 40,
+        "same_pairs": 2
+      },
+      "polarity_differs": {
+        "bcubed_f1": 0.0,
+        "bcubed_precision": 0.0,
+        "bcubed_recall": 0.0,
+        "over_merge_rate": 0.0,
+        "pairs": 40,
+        "same_pairs": 1
+      },
+      "qualifier_differs": {
+        "bcubed_f1": 0.0,
+        "bcubed_precision": 0.0,
+        "bcubed_recall": 0.0,
+        "over_merge_rate": 0.0339,
+        "pairs": 60,
+        "same_pairs": 1
+      },
+      "random_far": {
+        "bcubed_f1": 0.0,
+        "bcubed_precision": 0.0,
+        "bcubed_recall": 0.0,
+        "over_merge_rate": 0.0,
+        "pairs": 70,
+        "same_pairs": 0
+      },
+      "very_high_sim": {
+        "bcubed_f1": 0.1818,
+        "bcubed_precision": 0.1111,
+        "bcubed_recall": 0.5,
+        "over_merge_rate": 0.4444,
+        "pairs": 20,
+        "same_pairs": 2
+      }
+    },
+    "config_hash": "5af931a259e49bf8",
+    "equivalence_threshold": 0.85,
+    "gold_pairs": 300,
+    "over_merge_rate": 0.0947,
+    "pairs_covered_by_clustering": 300,
+    "same_pairs": 15,
+    "threshold_sweep": [
+      {
+        "bcubed_f1": 0.2308,
+        "bcubed_precision": 0.1622,
+        "bcubed_recall": 0.4,
+        "equivalence_threshold": 0.75,
+        "nodes": 1458,
+        "over_merge_rate": 0.1088
+      },
+      {
+        "bcubed_f1": 0.1961,
+        "bcubed_precision": 0.1389,
+        "bcubed_recall": 0.3333,
+        "equivalence_threshold": 0.8,
+        "nodes": 1721,
+        "over_merge_rate": 0.1088
+      },
+      {
+        "bcubed_f1": 0.2128,
+        "bcubed_precision": 0.1562,
+        "bcubed_recall": 0.3333,
+        "equivalence_threshold": 0.85,
+        "nodes": 1872,
+        "over_merge_rate": 0.0947
+      },
+      {
+        "bcubed_f1": 0.2222,
+        "bcubed_precision": 0.1905,
+        "bcubed_recall": 0.2667,
+        "equivalence_threshold": 0.9,
+        "nodes": 1952,
+        "over_merge_rate": 0.0596
+      },
+      {
+        "bcubed_f1": 0.0,
+        "bcubed_precision": 0.0,
+        "bcubed_recall": 0.0,
+        "equivalence_threshold": 0.95,
+        "nodes": 1970,
+        "over_merge_rate": 0.0105
+      }
+    ]
+  },
+  "config_hash": "5af931a259e49bf8"
+}

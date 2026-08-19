@@ -1,0 +1,23 @@
+{
+  "_about": "Typed over blocking candidates, not over confirmed contradictions: the graph has no edges yet, so this measures what the rules CAN type, and the downgrade rate is over candidate pairs rather than over true conflicts. It will be restated once M2 has labelled the edges.",
+  "by_type": {
+    "direct_negation": 1844,
+    "methodological": 1206,
+    "numeric_disagreement": 878,
+    "scope_mismatch": 1285,
+    "temporal_drift": 944,
+    "undetermined": 7936
+  },
+  "decided_by": {
+    "rule:effect_size": 878,
+    "rule:polarity": 1844,
+    "rule:recency": 944,
+    "rule:rigor": 1206,
+    "rule:scope": 1285,
+    "undetermined": 7936
+  },
+  "downgrade_rate": 0.0912,
+  "downgraded": 1285,
+  "typed": 14093,
+  "undetermined": 7936
+}

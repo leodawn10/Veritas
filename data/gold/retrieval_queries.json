@@ -1,0 +1,80 @@
+{
+  "_about": {
+    "purpose": "Hand-labeled retrieval gold set for M3.",
+    "how_labeled": "60 queries written by hand after reading every document title in the corpus, grouped by topic. Relevance was judged on whether the document addresses the question, not on term overlap with the query -- labeling on term overlap would make BM25 look artificially perfect and the comparison meaningless.",
+    "doc_key": "Documents are referenced by the last 6 characters of their doc_id. The loader resolves each to a full doc_id and fails loudly on an ambiguous or missing key, so a corpus rebuild cannot silently invalidate the labels.",
+    "known_limitation": "Labels were assigned within each query's own topic pool. A genuinely relevant document filed under a different topic would be unlabeled and counted as a miss. This depresses absolute recall slightly but applies identically to every system compared, so the ranking between systems is unaffected.",
+    "queries": 60
+  },
+  "queries": [
+    {"id": "q01", "topic": "saturated_fat", "text": "does reducing saturated fat intake lower LDL cholesterol", "relevant": ["318456", "dd8493", "247ff3"]},
+    {"id": "q02", "topic": "saturated_fat", "text": "is the cholesterol hypothesis of heart disease still supported by evidence", "relevant": ["247ff3", "503b21", "e80c63", "7d3af5"]},
+    {"id": "q03", "topic": "saturated_fat", "text": "are seed oils a contributor to heart disease", "relevant": ["7d3af5", "0fb75b"]},
+    {"id": "q04", "topic": "saturated_fat", "text": "mediterranean diet for prevention of coronary heart disease", "relevant": ["5e65db", "012ea8"]},
+    {"id": "q05", "topic": "saturated_fat", "text": "should dietary guidelines cap saturated fatty acid intake", "relevant": ["42b11d", "a9c586", "f029b9"]},
+    {"id": "q06", "topic": "saturated_fat", "text": "health effects of trans fats and interesterified fats", "relevant": ["7e748b", "a9c586"]},
+
+    {"id": "q07", "topic": "vitamin_d", "text": "does vitamin D supplementation increase bone mineral density", "relevant": ["13e453", "148f61", "b2625d", "601f6b", "bc562c", "42d553", "aa56d1", "016ed6"]},
+    {"id": "q08", "topic": "vitamin_d", "text": "vitamin D supplementation and fracture prevention in adults", "relevant": ["148f61", "4a0638", "c612bf", "51d2ad"]},
+    {"id": "q09", "topic": "vitamin_d", "text": "effect of vitamin D on depression and anxiety", "relevant": ["19f59d"]},
+    {"id": "q10", "topic": "vitamin_d", "text": "guidance on screening for vitamin D deficiency", "relevant": ["51d2ad", "4f2572", "d5ce47"]},
+    {"id": "q11", "topic": "vitamin_d", "text": "risks of excessive vitamin D intake or overdose", "relevant": ["75f224"]},
+    {"id": "q12", "topic": "vitamin_d", "text": "vitamin D supplementation during pregnancy and offspring bone health", "relevant": ["601f6b", "bc562c"]},
+
+    {"id": "q13", "topic": "sodium", "text": "does dietary sodium reduction lower blood pressure", "relevant": ["04b08d", "2b0a2f", "aa064f", "2794c0", "6b0e0c", "b7b84d", "98e803", "8585bb"]},
+    {"id": "q14", "topic": "sodium", "text": "salt substitutes and potassium enriched salt for cardiovascular risk", "relevant": ["2794c0", "701163"]},
+    {"id": "q15", "topic": "sodium", "text": "criticism of methods used in dietary sodium research", "relevant": ["dc9ae5", "bce4e2", "2d31fe"]},
+    {"id": "q16", "topic": "sodium", "text": "high salt intake harms beyond raising blood pressure", "relevant": ["c3ad2d", "7f4036", "42df3a"]},
+    {"id": "q17", "topic": "sodium", "text": "salt intake and cardiovascular mortality dose response evidence", "relevant": ["2767d5", "2d31fe"]},
+    {"id": "q18", "topic": "sodium", "text": "gut microbiota mediating the effect of salt on blood pressure", "relevant": ["42df3a"]},
+
+    {"id": "q19", "topic": "red_meat", "text": "red and processed meat consumption and colorectal cancer risk", "relevant": ["07f6cc", "4cb51d", "d2da9c", "c737dc", "656c96"]},
+    {"id": "q20", "topic": "red_meat", "text": "processed meat and cardiovascular disease risk", "relevant": ["656c96", "9120b0", "f5baca", "2b4ae5"]},
+    {"id": "q21", "topic": "red_meat", "text": "replacing red meat with plant based protein alternatives", "relevant": ["abb205", "d0feb7", "2845dc", "c737dc"]},
+    {"id": "q22", "topic": "red_meat", "text": "environmental co-benefits of reducing meat consumption", "relevant": ["6e3757", "2845dc", "c3179a", "96879a", "74ada7"]},
+    {"id": "q23", "topic": "red_meat", "text": "red meat intake and pancreatic cancer risk", "relevant": ["cf7ac5"]},
+    {"id": "q24", "topic": "red_meat", "text": "do different types of meat carry different health risks", "relevant": ["fe6031", "1c7e54", "f41b1b", "9120b0"]},
+
+    {"id": "q25", "topic": "low_carb", "text": "low carbohydrate diet effect on glycemic control in type 2 diabetes", "relevant": ["b7fe3d", "206b7a", "461c15", "20206f", "95de6e", "121859"]},
+    {"id": "q26", "topic": "low_carb", "text": "ketogenic diet versus low fat diet for weight loss", "relevant": ["3b61c5", "c12255", "21e513", "3c91e1"]},
+    {"id": "q27", "topic": "low_carb", "text": "criticisms and risks of low carbohydrate diets", "relevant": ["1b0b1e", "b30cb3", "1a8d51"]},
+    {"id": "q28", "topic": "low_carb", "text": "ketogenic diet for psychiatric and neurological disorders", "relevant": ["756986", "d228e2", "65445e", "a489cb"]},
+    {"id": "q29", "topic": "low_carb", "text": "effect of low carbohydrate diets on bone turnover markers", "relevant": ["a07cd3"]},
+    {"id": "q30", "topic": "low_carb", "text": "ketogenic diet as adjunct therapy in cancer", "relevant": ["72af60", "ad9651", "c44d10"]},
+
+    {"id": "q31", "topic": "intermittent_fasting", "text": "does time restricted eating produce more weight loss than calorie restriction", "relevant": ["a6e25a", "c712e8", "3b61c5", "1dbc9c"]},
+    {"id": "q32", "topic": "intermittent_fasting", "text": "alternate day fasting compared with time restricted eating for fat mass", "relevant": ["64e17d", "4635c9"]},
+    {"id": "q33", "topic": "intermittent_fasting", "text": "intermittent fasting effects on blood glucose in type 2 diabetes", "relevant": ["4635c9", "1dbc9c", "827892"]},
+    {"id": "q34", "topic": "intermittent_fasting", "text": "potential harms of intermittent fasting", "relevant": ["5ac3fe", "5d787c", "4abe03"]},
+    {"id": "q35", "topic": "intermittent_fasting", "text": "intermittent fasting and reproductive hormones in women", "relevant": ["ceabbf", "8135df", "c46066"]},
+    {"id": "q36", "topic": "intermittent_fasting", "text": "quality and design of time restricted eating trials", "relevant": ["713c0e", "827892"]},
+
+    {"id": "q37", "topic": "omega3", "text": "do omega-3 supplements reduce cardiovascular events", "relevant": ["60a56a", "18eb0e", "e676f7", "3f0326", "579f0a", "d3383f"]},
+    {"id": "q38", "topic": "omega3", "text": "omega-3 fatty acids and risk of atrial fibrillation", "relevant": ["3eea86", "4bdabf", "eedc63"]},
+    {"id": "q39", "topic": "omega3", "text": "omega-3 supplementation for lowering triglycerides", "relevant": ["3e092c", "6197fa", "ef927a"]},
+    {"id": "q40", "topic": "omega3", "text": "krill oil compared with fish oil bioavailability", "relevant": ["aff3c5", "647bc3", "c802db"]},
+    {"id": "q41", "topic": "omega3", "text": "fish oil in dialysis and chronic kidney disease patients", "relevant": ["60a56a", "d3383f", "e676f7", "18eb0e"]},
+    {"id": "q42", "topic": "omega3", "text": "omega-3 fatty acids and metabolic syndrome", "relevant": ["9b3c51", "280fa5"]},
+
+    {"id": "q43", "topic": "sweeteners", "text": "do non-nutritive sweeteners alter the gut microbiome", "relevant": ["69bebe", "359c5d", "8119e5", "b9d74f", "a40f69", "0d64f8", "b261b8", "822dff"]},
+    {"id": "q44", "topic": "sweeteners", "text": "artificial sweeteners and glucose tolerance or insulin response", "relevant": ["822dff", "f06894", "fc86f7", "dcedb6"]},
+    {"id": "q45", "topic": "sweeteners", "text": "replacing sugar sweetened beverages with diet drinks for weight control", "relevant": ["3c3835", "78e1ad"]},
+    {"id": "q46", "topic": "sweeteners", "text": "aspartame safety assessment and acceptable daily intake", "relevant": ["e117aa", "900dab"]},
+    {"id": "q47", "topic": "sweeteners", "text": "non-nutritive sweetener intake in children and during pregnancy", "relevant": ["017440", "6d4f47", "c719da"]},
+    {"id": "q48", "topic": "sweeteners", "text": "sweeteners effect on appetite and brain reward response", "relevant": ["f92b97", "7f9898", "7d7e9d"]},
+
+    {"id": "q49", "topic": "eggs_cholesterol", "text": "egg consumption and cardiovascular disease risk", "relevant": ["3c53b6", "4e3beb", "79dfc5", "e0a496"]},
+    {"id": "q50", "topic": "eggs_cholesterol", "text": "effect of dietary cholesterol from eggs on LDL cholesterol", "relevant": ["7cb533", "4e3beb", "e0a496"]},
+    {"id": "q51", "topic": "eggs_cholesterol", "text": "egg consumption and all cause mortality", "relevant": ["00b076", "3c53b6"]},
+    {"id": "q52", "topic": "eggs_cholesterol", "text": "eggs choline and TMAO production", "relevant": ["3898c7", "f8e8db", "f633c4"]},
+    {"id": "q53", "topic": "eggs_cholesterol", "text": "egg consumption and risk of obesity", "relevant": ["c8a072"]},
+    {"id": "q54", "topic": "eggs_cholesterol", "text": "dietary cholesterol effect on blood pressure", "relevant": ["e2cf38"]},
+
+    {"id": "q55", "topic": "coffee", "text": "coffee consumption and cardiovascular disease risk", "relevant": ["25fbc2", "fcdaf3", "ca7d1b", "e6060f"]},
+    {"id": "q56", "topic": "coffee", "text": "caffeine and risk of arrhythmia or atrial fibrillation", "relevant": ["ca7d1b", "2c4eba", "4e59fd"]},
+    {"id": "q57", "topic": "coffee", "text": "habitual coffee consumption and heart failure risk", "relevant": ["611c11", "ded86f"]},
+    {"id": "q58", "topic": "coffee", "text": "effect of coffee on blood pressure", "relevant": ["e78e8a", "25fbc2"]},
+    {"id": "q59", "topic": "coffee", "text": "caffeine metabolism and genetic variation between individuals", "relevant": ["27ac0f"]},
+    {"id": "q60", "topic": "coffee", "text": "caffeine effects on cognitive and physical performance", "relevant": ["e8d489", "dcc37e", "afed90", "f55cbb"]}
+  ]
+}

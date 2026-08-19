@@ -1,0 +1,2113 @@
+{
+ "_about": {
+  "purpose": "Hand-labeled clustering gold set for M6: 300 claim pairs labeled same/different.",
+  "sampling": "Stratified, not uniform. Uniform sampling over ~2M possible pairs would be ~100% trivially-different and measure nothing. Strata: very_high_sim (>=0.93), high_sim (0.85-0.93), qualifier_differs (shared qualifier key with differing values), polarity_differs, mid_sim (0.70-0.85), random_far (<0.5).",
+  "labeling": "Every pair in very_high_sim, high_sim, qualifier_differs, polarity_differs and mid_sim was read and judged individually. random_far was labeled different after reading a 15-pair random sample (all trivially unrelated); this is recorded rather than presented as full manual review.",
+  "criterion": "SAME means the two claims assert the same proposition about the world -- paraphrase is allowed, differing specificity is allowed. DIFFERENT if they differ in effect size, population, dose, timeframe, exposure, outcome, or direction, or if one is a title/method/objective rather than an assertion.",
+  "class_balance": "15 same / 285 different. The low positive rate is a real property of this extractor's output, not a sampling artifact: the rule-based extractor emits many sentence fragments that are near-duplicates in embedding space but distinct as claims. B-cubed recall over 15 positives is correspondingly noisy, which is stated here rather than hidden behind a clean-looking F1.",
+  "annotator": "Single annotator (the implementing engineer); no inter-annotator agreement available.",
+  "pairs": 300
+ },
+ "pairs": [
+  {
+   "a": "rc_8ac01f0911b1ff1f",
+   "b": "rc_7dc51def4ffe7ea1",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.996
+  },
+  {
+   "a": "rc_f757b9c8c713d2c3",
+   "b": "rc_7dc51def4ffe7ea1",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.992
+  },
+  {
+   "a": "rc_f757b9c8c713d2c3",
+   "b": "rc_8ac01f0911b1ff1f",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.989
+  },
+  {
+   "a": "rc_56bb00c8724f2998",
+   "b": "rc_566d0a848a19bcfd",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.973
+  },
+  {
+   "a": "rc_566d0a848a19bcfd",
+   "b": "rc_42a225274d24d8b7",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.969
+  },
+  {
+   "a": "rc_56bb00c8724f2998",
+   "b": "rc_42a225274d24d8b7",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.955
+  },
+  {
+   "a": "rc_f2ca846035a882b8",
+   "b": "rc_2e6475df695d5bd1",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.951
+  },
+  {
+   "a": "rc_7085e280631e0d22",
+   "b": "rc_02fc5ac1308314b9",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.95
+  },
+  {
+   "a": "rc_cae834317a3ad84b",
+   "b": "rc_67bca9636ffc6f8b",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.942
+  },
+  {
+   "a": "rc_ca41e2ad70b4c345",
+   "b": "rc_7ed6b10440fa35d3",
+   "same": true,
+   "stratum": "very_high_sim",
+   "similarity": 0.94
+  },
+  {
+   "a": "rc_71e266373b905a8a",
+   "b": "rc_20d71099148370b9",
+   "same": true,
+   "stratum": "very_high_sim",
+   "similarity": 0.94
+  },
+  {
+   "a": "rc_a5aae534041291ea",
+   "b": "rc_a29863b176d323dd",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.94
+  },
+  {
+   "a": "rc_c78fd5e2734eed78",
+   "b": "rc_32806966b87391c1",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.938
+  },
+  {
+   "a": "rc_a3cbdb5a740440e4",
+   "b": "rc_5cb9ea53b2ae4657",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.937
+  },
+  {
+   "a": "rc_40a5ceb135596bd0",
+   "b": "rc_0b510fac9a5a555c",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.937
+  },
+  {
+   "a": "rc_3a12e9f2a24a1dcb",
+   "b": "rc_035c00f68c315db3",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.936
+  },
+  {
+   "a": "rc_fe7b4adf31e134d8",
+   "b": "rc_017f86fd754c217d",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.936
+  },
+  {
+   "a": "rc_fed9f18c86debbca",
+   "b": "rc_bf863bda8cd0c449",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.934
+  },
+  {
+   "a": "rc_92fedc2292856aed",
+   "b": "rc_09ec45aa6937bd95",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.933
+  },
+  {
+   "a": "rc_a29602f131338a90",
+   "b": "rc_40a5ceb135596bd0",
+   "same": false,
+   "stratum": "very_high_sim",
+   "similarity": 0.931
+  },
+  {
+   "a": "rc_8503618a41fb977b",
+   "b": "rc_5457443e1db3a061",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.928
+  },
+  {
+   "a": "rc_ba85a87bb3634cf0",
+   "b": "rc_035c00f68c315db3",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.927
+  },
+  {
+   "a": "rc_be1af65991713669",
+   "b": "rc_abffda33cfbe4cfb",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.926
+  },
+  {
+   "a": "rc_a4aba5435971cc6a",
+   "b": "rc_286b4571da70a884",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.925
+  },
+  {
+   "a": "rc_c6b5eb7a24d501f8",
+   "b": "rc_8e4a6e440a7a566b",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.925
+  },
+  {
+   "a": "rc_be97056ae4954b6a",
+   "b": "rc_4dae10b4ad8ac0f8",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.923
+  },
+  {
+   "a": "rc_731db06342f08a60",
+   "b": "rc_6379aad5da15bac6",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.923
+  },
+  {
+   "a": "rc_7f3eb3d5ba8e054b",
+   "b": "rc_4186c762b1cd3143",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.923
+  },
+  {
+   "a": "rc_519888c0c24b31d6",
+   "b": "rc_2e6475df695d5bd1",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.922
+  },
+  {
+   "a": "rc_dae4e51a2aef743a",
+   "b": "rc_48ad890ce268fbfb",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.92
+  },
+  {
+   "a": "rc_91b6af532c03ce2d",
+   "b": "rc_017f86fd754c217d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.918
+  },
+  {
+   "a": "rc_d0f83f4ee71b161e",
+   "b": "rc_0593f04ba2bffe72",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.918
+  },
+  {
+   "a": "rc_ba85a87bb3634cf0",
+   "b": "rc_3a12e9f2a24a1dcb",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.918
+  },
+  {
+   "a": "rc_af153ef1c790ef56",
+   "b": "rc_71b66a548144793c",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.918
+  },
+  {
+   "a": "rc_d1d266d28d238f2b",
+   "b": "rc_4b5b6f680c445ae4",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.918
+  },
+  {
+   "a": "rc_8b38bfe6b476a260",
+   "b": "rc_83dbb5545953c71e",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.916
+  },
+  {
+   "a": "rc_775f49a677ef357e",
+   "b": "rc_4f7a2741faaaf560",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.915
+  },
+  {
+   "a": "rc_c404ed788df239f7",
+   "b": "rc_b024806923485f45",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.914
+  },
+  {
+   "a": "rc_a29602f131338a90",
+   "b": "rc_0b510fac9a5a555c",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.914
+  },
+  {
+   "a": "rc_d77fc73b3fb333a0",
+   "b": "rc_9007042604f7d8fc",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.914
+  },
+  {
+   "a": "rc_a1ab30a050bf707d",
+   "b": "rc_20d4dbf99f37e730",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.914
+  },
+  {
+   "a": "rc_60fa740eafe740fe",
+   "b": "rc_136ec65395e8369a",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.913
+  },
+  {
+   "a": "rc_ee78f4246d33216f",
+   "b": "rc_11f0afbb20e1a1ec",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.913
+  },
+  {
+   "a": "rc_e5778d0a36b4b4d7",
+   "b": "rc_865ea4f830b024a2",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.911
+  },
+  {
+   "a": "rc_d80cf09338c0b719",
+   "b": "rc_4c3de755234a7c67",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.911
+  },
+  {
+   "a": "rc_f0280f6f0502bee1",
+   "b": "rc_05056b67d74f9fe3",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.91
+  },
+  {
+   "a": "rc_5da6f91912084887",
+   "b": "rc_3e1faf3d0cc41cb6",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.907
+  },
+  {
+   "a": "rc_5bf12cd7df65f577",
+   "b": "rc_1118f6604126c7ce",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.907
+  },
+  {
+   "a": "rc_a29602f131338a90",
+   "b": "rc_7ff87a7ddc4e32f6",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.907
+  },
+  {
+   "a": "rc_f0d2e8af75036ce8",
+   "b": "rc_09ec45aa6937bd95",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.906
+  },
+  {
+   "a": "rc_c8e07621c634e5b2",
+   "b": "rc_1213af8f44a2ae10",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.906
+  },
+  {
+   "a": "rc_ec477cb9446ab725",
+   "b": "rc_ae78e5f982e00e5f",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.905
+  },
+  {
+   "a": "rc_9e51bed10334fa97",
+   "b": "rc_1207d31919497fc1",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.904
+  },
+  {
+   "a": "rc_71230209d3928124",
+   "b": "rc_46a1bb6bcd460b9a",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.904
+  },
+  {
+   "a": "rc_f794836fc48f9fa5",
+   "b": "rc_948760b8c47d1e15",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.904
+  },
+  {
+   "a": "rc_c8e07621c634e5b2",
+   "b": "rc_3ef7e9fc951276c7",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.903
+  },
+  {
+   "a": "rc_09fb7f691c133d01",
+   "b": "rc_0450328830a2d83f",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.903
+  },
+  {
+   "a": "rc_7ad09062bfbefc1e",
+   "b": "rc_1b74de2903307b82",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.903
+  },
+  {
+   "a": "rc_d2baf52caee83a0c",
+   "b": "rc_5d40221520c82b6d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.902
+  },
+  {
+   "a": "rc_e48bf73abbf0f68c",
+   "b": "rc_b79d93dbd9d15c27",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.902
+  },
+  {
+   "a": "rc_997ea51804e334f2",
+   "b": "rc_2fb9c597b9cf2f31",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.901
+  },
+  {
+   "a": "rc_f9b59849a36a4e84",
+   "b": "rc_a1ab30a050bf707d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.901
+  },
+  {
+   "a": "rc_f9a7b5a44a112b55",
+   "b": "rc_7d87071285fea983",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.9
+  },
+  {
+   "a": "rc_8836f89f677a4dd0",
+   "b": "rc_77bf140bf4a45859",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.9
+  },
+  {
+   "a": "rc_b503a17a3bb6f278",
+   "b": "rc_921f2eb8a04d0a77",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.9
+  },
+  {
+   "a": "rc_a87d78e5fd2171a8",
+   "b": "rc_a4e2af86e6d0ec05",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.9
+  },
+  {
+   "a": "rc_c36309b05d3e6912",
+   "b": "rc_b71ab0ba5eecfe73",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.899
+  },
+  {
+   "a": "rc_32806966b87391c1",
+   "b": "rc_123b4ed594e941c7",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.899
+  },
+  {
+   "a": "rc_9007042604f7d8fc",
+   "b": "rc_71b66a548144793c",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.899
+  },
+  {
+   "a": "rc_b77a9a4a3ce63329",
+   "b": "rc_265611cc543b798e",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.898
+  },
+  {
+   "a": "rc_b79d93dbd9d15c27",
+   "b": "rc_8aa372a77ba41649",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.897
+  },
+  {
+   "a": "rc_948760b8c47d1e15",
+   "b": "rc_53387c798726a47a",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.896
+  },
+  {
+   "a": "rc_fe7b4adf31e134d8",
+   "b": "rc_ee2c7cc23fe00aff",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.896
+  },
+  {
+   "a": "rc_fc914c83cae48ad7",
+   "b": "rc_569e8eea88735fbe",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.896
+  },
+  {
+   "a": "rc_997ea51804e334f2",
+   "b": "rc_5415bf76b2ee835d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.896
+  },
+  {
+   "a": "rc_ed15ef82643daa4c",
+   "b": "rc_ca5a97841c46a68d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.896
+  },
+  {
+   "a": "rc_ee2c7cc23fe00aff",
+   "b": "rc_017f86fd754c217d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.895
+  },
+  {
+   "a": "rc_92c0bb90fc53a2a0",
+   "b": "rc_3907aca4250969b5",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.895
+  },
+  {
+   "a": "rc_f477cae2b1bd23e6",
+   "b": "rc_32806966b87391c1",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.895
+  },
+  {
+   "a": "rc_477c473464b29493",
+   "b": "rc_096a895ab9fa89dc",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.894
+  },
+  {
+   "a": "rc_7ff87a7ddc4e32f6",
+   "b": "rc_40a5ceb135596bd0",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.894
+  },
+  {
+   "a": "rc_be97056ae4954b6a",
+   "b": "rc_406f04e131949ca1",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.893
+  },
+  {
+   "a": "rc_c39d9f9e5e4df731",
+   "b": "rc_504742a3e589d1bb",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.893
+  },
+  {
+   "a": "rc_fed9f18c86debbca",
+   "b": "rc_5d40221520c82b6d",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.893
+  },
+  {
+   "a": "rc_efbcb70bd39546a8",
+   "b": "rc_1f3445c6e1747f3c",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.893
+  },
+  {
+   "a": "rc_ae962afb6fdf8cf2",
+   "b": "rc_9db1a07515f766be",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.892
+  },
+  {
+   "a": "rc_1402436c1bbc22f7",
+   "b": "rc_136ec65395e8369a",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.89
+  },
+  {
+   "a": "rc_c12061ffd7331ef9",
+   "b": "rc_25fc11818de7eabd",
+   "same": true,
+   "stratum": "high_sim",
+   "similarity": 0.89
+  },
+  {
+   "a": "rc_60fa740eafe740fe",
+   "b": "rc_1402436c1bbc22f7",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.89
+  },
+  {
+   "a": "rc_efcb67a65fba18b1",
+   "b": "rc_aa7223df781a4998",
+   "same": false,
+   "stratum": "high_sim",
+   "similarity": 0.889
+  },
+  {
+   "a": "rc_d7286fadfa036ebf",
+   "b": "rc_4c2d7c2c53f46e00",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.887
+  },
+  {
+   "a": "rc_cf8fb3a2d8bbc252",
+   "b": "rc_92c9e1039f041c7b",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.886
+  },
+  {
+   "a": "rc_ed17e491c9cf7030",
+   "b": "rc_d1d266d28d238f2b",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.884
+  },
+  {
+   "a": "rc_b7b27a10a2290e2c",
+   "b": "rc_406f04e131949ca1",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.884
+  },
+  {
+   "a": "rc_1daa0b6da637904a",
+   "b": "rc_13cd27a856c42b84",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.882
+  },
+  {
+   "a": "rc_71b66a548144793c",
+   "b": "rc_6f2a32f9fe310910",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.881
+  },
+  {
+   "a": "rc_a87d78e5fd2171a8",
+   "b": "rc_6fad68acfd3e9b75",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.88
+  },
+  {
+   "a": "rc_d7bdaec3f04a9885",
+   "b": "rc_c78fd5e2734eed78",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.878
+  },
+  {
+   "a": "rc_b68dd80623ac5146",
+   "b": "rc_32473cd1709cbfe7",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.877
+  },
+  {
+   "a": "rc_edc79fec0bdbc4b0",
+   "b": "rc_32473cd1709cbfe7",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.877
+  },
+  {
+   "a": "rc_d1d266d28d238f2b",
+   "b": "rc_88aee0341e48db39",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.877
+  },
+  {
+   "a": "rc_c39d9f9e5e4df731",
+   "b": "rc_6f2a32f9fe310910",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.876
+  },
+  {
+   "a": "rc_fad38229339a8b8f",
+   "b": "rc_9105524fa8027341",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.876
+  },
+  {
+   "a": "rc_906a8b675a03ad71",
+   "b": "rc_1da23fabf54c39c1",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.876
+  },
+  {
+   "a": "rc_f899e0bc55582e13",
+   "b": "rc_d32a52a413509c4f",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.874
+  },
+  {
+   "a": "rc_8fb948559f90799f",
+   "b": "rc_2207ce46b1b5cb3b",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.873
+  },
+  {
+   "a": "rc_b503a17a3bb6f278",
+   "b": "rc_325715ec874bd34e",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.873
+  },
+  {
+   "a": "rc_bd36ed79577586a5",
+   "b": "rc_bab11b208f378ef8",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.871
+  },
+  {
+   "a": "rc_ed5e132e902b0f8b",
+   "b": "rc_aa7223df781a4998",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.871
+  },
+  {
+   "a": "rc_c39d9f9e5e4df731",
+   "b": "rc_71b66a548144793c",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.871
+  },
+  {
+   "a": "rc_c78fd5e2734eed78",
+   "b": "rc_4c5df4a4ea98e3d4",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.871
+  },
+  {
+   "a": "rc_cadf4b7392aea60c",
+   "b": "rc_2d13618c2a14322f",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.87
+  },
+  {
+   "a": "rc_abf8985515cda49c",
+   "b": "rc_6adf69e68c3d5b05",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.87
+  },
+  {
+   "a": "rc_a4e2af86e6d0ec05",
+   "b": "rc_53c40e43d9a3a5e6",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.869
+  },
+  {
+   "a": "rc_b503d9a978e152e1",
+   "b": "rc_a524fe2d3ebd5b7a",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.869
+  },
+  {
+   "a": "rc_f899e0bc55582e13",
+   "b": "rc_5d40221520c82b6d",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.868
+  },
+  {
+   "a": "rc_ef9396d78184e87f",
+   "b": "rc_da821c35b0f31c8c",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.868
+  },
+  {
+   "a": "rc_6523a8b7dd003899",
+   "b": "rc_023ff0e1525e37fa",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.868
+  },
+  {
+   "a": "rc_eb08edabee89b199",
+   "b": "rc_7909a282674340d0",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.866
+  },
+  {
+   "a": "rc_77bf140bf4a45859",
+   "b": "rc_44ce685e0c6ff256",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.865
+  },
+  {
+   "a": "rc_2fa19ba9d649c5fe",
+   "b": "rc_0de34f9f672b28c9",
+   "same": true,
+   "stratum": "qualifier_differs",
+   "similarity": 0.865
+  },
+  {
+   "a": "rc_db33f62db14a9102",
+   "b": "rc_9b7d387892ac97fa",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.864
+  },
+  {
+   "a": "rc_a4aba5435971cc6a",
+   "b": "rc_5ae9be96f930b88b",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.863
+  },
+  {
+   "a": "rc_bd923fd804678a77",
+   "b": "rc_a6fe47332cd56301",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.862
+  },
+  {
+   "a": "rc_c51e9b25ec2ac606",
+   "b": "rc_a88923cf7ab16611",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.86
+  },
+  {
+   "a": "rc_f899e0bc55582e13",
+   "b": "rc_66ad8754616f6d9e",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.86
+  },
+  {
+   "a": "rc_f1f315d22a64c037",
+   "b": "rc_18e342bfb26b327f",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.86
+  },
+  {
+   "a": "rc_af1901f3e57ebac4",
+   "b": "rc_1bdac7927fc19ddf",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.857
+  },
+  {
+   "a": "rc_90824aec214d3ecb",
+   "b": "rc_7aec1615c4fa6994",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.856
+  },
+  {
+   "a": "rc_2bd248754eccfe0a",
+   "b": "rc_0de34f9f672b28c9",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.855
+  },
+  {
+   "a": "rc_ac2480e18fbc23f6",
+   "b": "rc_08f84da3b9b1f621",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.855
+  },
+  {
+   "a": "rc_88aee0341e48db39",
+   "b": "rc_51d5067240a56a4f",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.855
+  },
+  {
+   "a": "rc_a996b80291bfc99b",
+   "b": "rc_5cb9ea53b2ae4657",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.853
+  },
+  {
+   "a": "rc_bfff3a748efb1b55",
+   "b": "rc_4dae10b4ad8ac0f8",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.853
+  },
+  {
+   "a": "rc_9007042604f7d8fc",
+   "b": "rc_53e4b91ca2c72179",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.853
+  },
+  {
+   "a": "rc_71b66a548144793c",
+   "b": "rc_53e4b91ca2c72179",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.852
+  },
+  {
+   "a": "rc_f899e0bc55582e13",
+   "b": "rc_d2baf52caee83a0c",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.852
+  },
+  {
+   "a": "rc_a96c79845064c8ea",
+   "b": "rc_97fa7bf92ff55775",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.851
+  },
+  {
+   "a": "rc_d017fc56c6e15c23",
+   "b": "rc_9756bb40eb758b71",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.85
+  },
+  {
+   "a": "rc_d48142b7ae953ffd",
+   "b": "rc_ba0013fdbbca9b87",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.85
+  },
+  {
+   "a": "rc_5648831c3d98fa9a",
+   "b": "rc_561276b55c766df8",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_8e1b8a206687617d",
+   "b": "rc_46a1bb6bcd460b9a",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_e1481b15bcfecd48",
+   "b": "rc_322fa1038b18e842",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_d112feaf8d370412",
+   "b": "rc_6b1c461e499bcc7f",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_bc2a3b064aafe60a",
+   "b": "rc_11b3901fda40dd5a",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_afc50554e9f86d63",
+   "b": "rc_6452dfba6d9dd1d2",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_865ea4f830b024a2",
+   "b": "rc_3b66ec1eb06ca20a",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_edc79fec0bdbc4b0",
+   "b": "rc_b68dd80623ac5146",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_a524fe2d3ebd5b7a",
+   "b": "rc_40a5ceb135596bd0",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_c0a688cb3605428d",
+   "b": "rc_1bc0e3684c1d0d96",
+   "same": false,
+   "stratum": "qualifier_differs",
+   "similarity": 0.845
+  },
+  {
+   "a": "rc_38b65baad6a48e51",
+   "b": "rc_2a2ac98738973b96",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.886
+  },
+  {
+   "a": "rc_f9b59849a36a4e84",
+   "b": "rc_20d4dbf99f37e730",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.879
+  },
+  {
+   "a": "rc_71b66a548144793c",
+   "b": "rc_504742a3e589d1bb",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.879
+  },
+  {
+   "a": "rc_6f2a32f9fe310910",
+   "b": "rc_504742a3e589d1bb",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.876
+  },
+  {
+   "a": "rc_7346352756127bee",
+   "b": "rc_549617cf8c6bcc74",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.873
+  },
+  {
+   "a": "rc_ca5a97841c46a68d",
+   "b": "rc_bb2f015d3248665a",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.873
+  },
+  {
+   "a": "rc_f5b040d42f055028",
+   "b": "rc_80f3ed84cc56e676",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.872
+  },
+  {
+   "a": "rc_77bf140bf4a45859",
+   "b": "rc_0bdbdf97846eeea9",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.872
+  },
+  {
+   "a": "rc_be1af65991713669",
+   "b": "rc_66719c0ede5a94e1",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.872
+  },
+  {
+   "a": "rc_ca5a97841c46a68d",
+   "b": "rc_9d086b708e506ea6",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.871
+  },
+  {
+   "a": "rc_504742a3e589d1bb",
+   "b": "rc_4c53b8b326c6f193",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.869
+  },
+  {
+   "a": "rc_afaa3a1dcfbf90bf",
+   "b": "rc_ab12df963a6d7c45",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.867
+  },
+  {
+   "a": "rc_4a73f40f1b9bbad6",
+   "b": "rc_09ec45aa6937bd95",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.866
+  },
+  {
+   "a": "rc_c76d24bb3ecf7d9a",
+   "b": "rc_be3d6ee5f01cfd2b",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.863
+  },
+  {
+   "a": "rc_d1dad2df621c378e",
+   "b": "rc_b107b70693f96bca",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.862
+  },
+  {
+   "a": "rc_9959d0e1fc91016d",
+   "b": "rc_2a2ac98738973b96",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.861
+  },
+  {
+   "a": "rc_dc9f1dd5cf8a215b",
+   "b": "rc_7b54d5cdbfa2aba7",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.859
+  },
+  {
+   "a": "rc_d4952744c63346b7",
+   "b": "rc_0a7a7fac3ad6253e",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.859
+  },
+  {
+   "a": "rc_ee78f4246d33216f",
+   "b": "rc_2eb05dca24a5b10e",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.856
+  },
+  {
+   "a": "rc_8d8f480176372686",
+   "b": "rc_549617cf8c6bcc74",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.853
+  },
+  {
+   "a": "rc_9007042604f7d8fc",
+   "b": "rc_353cc741007f8225",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.853
+  },
+  {
+   "a": "rc_bab11b208f378ef8",
+   "b": "rc_43b4fa38b61acbaf",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.851
+  },
+  {
+   "a": "rc_9007042604f7d8fc",
+   "b": "rc_1dd6b46866e3c6eb",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.85
+  },
+  {
+   "a": "rc_504742a3e589d1bb",
+   "b": "rc_353cc741007f8225",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_c84f23e51b84abc7",
+   "b": "rc_aec2c8c3d56890e9",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_9c5106d76750f97a",
+   "b": "rc_08a650825cee90f6",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_d7d4138d0167b121",
+   "b": "rc_8e4a6e440a7a566b",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_d77fc73b3fb333a0",
+   "b": "rc_09ec45aa6937bd95",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.845
+  },
+  {
+   "a": "rc_bd36ed79577586a5",
+   "b": "rc_43b4fa38b61acbaf",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.843
+  },
+  {
+   "a": "rc_4058311387ad291b",
+   "b": "rc_1f3445c6e1747f3c",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.841
+  },
+  {
+   "a": "rc_813ed2a6599787c5",
+   "b": "rc_1e5a0d20b856982d",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.841
+  },
+  {
+   "a": "rc_3ac30960d3db6ce4",
+   "b": "rc_0aad4c5860639da5",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.839
+  },
+  {
+   "a": "rc_71b66a548144793c",
+   "b": "rc_09ec45aa6937bd95",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.837
+  },
+  {
+   "a": "rc_3d98d34e457e460b",
+   "b": "rc_2207ce46b1b5cb3b",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.837
+  },
+  {
+   "a": "rc_e1481b15bcfecd48",
+   "b": "rc_ca5a97841c46a68d",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.837
+  },
+  {
+   "a": "rc_ab12df963a6d7c45",
+   "b": "rc_a3cbdb5a740440e4",
+   "same": true,
+   "stratum": "polarity_differs",
+   "similarity": 0.837
+  },
+  {
+   "a": "rc_d77fc73b3fb333a0",
+   "b": "rc_504742a3e589d1bb",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.837
+  },
+  {
+   "a": "rc_906a8b675a03ad71",
+   "b": "rc_55c21477bc09b93f",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.836
+  },
+  {
+   "a": "rc_6b745e90e6c09e1c",
+   "b": "rc_504742a3e589d1bb",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.836
+  },
+  {
+   "a": "rc_b107b70693f96bca",
+   "b": "rc_06d8df7a95b03355",
+   "same": false,
+   "stratum": "polarity_differs",
+   "similarity": 0.833
+  },
+  {
+   "a": "rc_f757b9c8c713d2c3",
+   "b": "rc_b71ab0ba5eecfe73",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.85
+  },
+  {
+   "a": "rc_85102db6c3e4b69b",
+   "b": "rc_78d479fc43d06e13",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.85
+  },
+  {
+   "a": "rc_fc406d81cd41c2ee",
+   "b": "rc_2521f1fae39a3e76",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.85
+  },
+  {
+   "a": "rc_d77fc73b3fb333a0",
+   "b": "rc_a6a2933ebe954a29",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_f794836fc48f9fa5",
+   "b": "rc_c4ef947db9cd35f1",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_b77a9a4a3ce63329",
+   "b": "rc_7580b3950cb200d0",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_8fb948559f90799f",
+   "b": "rc_3fc8074d44df0e59",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_6c986097deb33e24",
+   "b": "rc_3452529dcf6f4748",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_f75e33e344a9653c",
+   "b": "rc_b024806923485f45",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_c4ef947db9cd35f1",
+   "b": "rc_3f55b2e3b7b56eb8",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.849
+  },
+  {
+   "a": "rc_79517e4abef9a21f",
+   "b": "rc_1ace4dc9b04d780a",
+   "same": true,
+   "stratum": "mid_sim",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_22b8e257e8827234",
+   "b": "rc_06c398fc2c0e4f38",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_f2ca846035a882b8",
+   "b": "rc_a29602f131338a90",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_5666a2736172915d",
+   "b": "rc_186ccdde619af071",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_c784a5e539c83546",
+   "b": "rc_13cd27a856c42b84",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_a4e2af86e6d0ec05",
+   "b": "rc_4aa11c4c42e9972a",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.848
+  },
+  {
+   "a": "rc_dc120604375d2472",
+   "b": "rc_3ceb676909e92058",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_f62dc35662f07d98",
+   "b": "rc_d5ec55c4b670a96a",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_b71ab0ba5eecfe73",
+   "b": "rc_8ac01f0911b1ff1f",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_a29602f131338a90",
+   "b": "rc_13cd27a856c42b84",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_f75e33e344a9653c",
+   "b": "rc_ce0024ddaeb85d0c",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_9007042604f7d8fc",
+   "b": "rc_09ec45aa6937bd95",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_a2a62ae1121fa733",
+   "b": "rc_8d1decb8c28452cc",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_5e4d75ddb838a626",
+   "b": "rc_3907aca4250969b5",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_66ad8754616f6d9e",
+   "b": "rc_2e6475df695d5bd1",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_ddbd17f7da0f6c9c",
+   "b": "rc_a59aa15e06b4d9b5",
+   "same": true,
+   "stratum": "mid_sim",
+   "similarity": 0.847
+  },
+  {
+   "a": "rc_5a82eb53c5b50aed",
+   "b": "rc_53e4b91ca2c72179",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_67bca9636ffc6f8b",
+   "b": "rc_633bef119c9a35c5",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_f0280f6f0502bee1",
+   "b": "rc_9cfb42201aa18733",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_92c0bb90fc53a2a0",
+   "b": "rc_540342980f302002",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_d6b281f0fc903d8c",
+   "b": "rc_b0675888b1aa7ced",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_a5aae534041291ea",
+   "b": "rc_2e6475df695d5bd1",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_5bb3e3d4c6d80bc3",
+   "b": "rc_2b18a379b2480d4e",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_7ff87a7ddc4e32f6",
+   "b": "rc_2e6475df695d5bd1",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_b71ab0ba5eecfe73",
+   "b": "rc_66ad8754616f6d9e",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_6b745e90e6c09e1c",
+   "b": "rc_53e4b91ca2c72179",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.846
+  },
+  {
+   "a": "rc_a29602f131338a90",
+   "b": "rc_265611cc543b798e",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.845
+  },
+  {
+   "a": "rc_1207d31919497fc1",
+   "b": "rc_11b3901fda40dd5a",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.845
+  },
+  {
+   "a": "rc_c78fd5e2734eed78",
+   "b": "rc_72425ce1db3b75a2",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.845
+  },
+  {
+   "a": "rc_c4ef947db9cd35f1",
+   "b": "rc_948760b8c47d1e15",
+   "same": false,
+   "stratum": "mid_sim",
+   "similarity": 0.845
+  },
+  {
+   "a": "rc_0c862100d92fdfc2",
+   "b": "rc_5dc23be81b1586ff",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.494
+  },
+  {
+   "a": "rc_0e1d4f1f5df3ab45",
+   "b": "rc_988fa31d21e4edca",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.498
+  },
+  {
+   "a": "rc_6eb8f537abfbd52f",
+   "b": "rc_1d99237ea2829386",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.419
+  },
+  {
+   "a": "rc_9f9b32c172592287",
+   "b": "rc_de5ea6e39b38e07c",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.444
+  },
+  {
+   "a": "rc_00fca6ffacda5247",
+   "b": "rc_f70979b678244ea0",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.476
+  },
+  {
+   "a": "rc_0176b0ceb8fa42d8",
+   "b": "rc_ce4eb90d11ef523a",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.481
+  },
+  {
+   "a": "rc_6161d6321287fb10",
+   "b": "rc_485e9f68d52e41ed",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.417
+  },
+  {
+   "a": "rc_017a0294703738a2",
+   "b": "rc_ea2c6faae24b4593",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.49
+  },
+  {
+   "a": "rc_1f3e0f3da8b9454d",
+   "b": "rc_9b12d60ada21f4bd",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.473
+  },
+  {
+   "a": "rc_504742a3e589d1bb",
+   "b": "rc_c258d5825d4debb7",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.48
+  },
+  {
+   "a": "rc_4165811135c7fb31",
+   "b": "rc_45fcc0ffeec13edd",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.473
+  },
+  {
+   "a": "rc_45d431affca8c01d",
+   "b": "rc_2bd248754eccfe0a",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.493
+  },
+  {
+   "a": "rc_31f7bf319b1c6a32",
+   "b": "rc_5db14cca28ba38e4",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.499
+  },
+  {
+   "a": "rc_366abdbb4b12fbf7",
+   "b": "rc_6c7885b976651d4f",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.498
+  },
+  {
+   "a": "rc_1c056f9fe239fdb6",
+   "b": "rc_579236a9cb895f41",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.436
+  },
+  {
+   "a": "rc_5415bf76b2ee835d",
+   "b": "rc_58096c1ad6d756a3",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.462
+  },
+  {
+   "a": "rc_dbaf2ec40ce0d69e",
+   "b": "rc_4d37b7b5a845ebac",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.469
+  },
+  {
+   "a": "rc_d017fc56c6e15c23",
+   "b": "rc_424a9edb66a1fbaa",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.488
+  },
+  {
+   "a": "rc_c5789295e5c02511",
+   "b": "rc_34f588e80f9e7dda",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.415
+  },
+  {
+   "a": "rc_7609bfd41d4abcf0",
+   "b": "rc_80cb139a5a60867d",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.424
+  },
+  {
+   "a": "rc_7731fca03033d251",
+   "b": "rc_1e6d538cceeb6b60",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.497
+  },
+  {
+   "a": "rc_ec78d4cc3c7a0727",
+   "b": "rc_f9026c6fce591b26",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.408
+  },
+  {
+   "a": "rc_71e266373b905a8a",
+   "b": "rc_7ab048fcde05ec0b",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.428
+  },
+  {
+   "a": "rc_3bb12228cebd4d69",
+   "b": "rc_7a2888a3c1637755",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.433
+  },
+  {
+   "a": "rc_2ca2381c5264fdbd",
+   "b": "rc_4ee7bb86920c2d7a",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.427
+  },
+  {
+   "a": "rc_e69a669a87059238",
+   "b": "rc_d0b6821f486bad00",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.439
+  },
+  {
+   "a": "rc_cb38b798286c5009",
+   "b": "rc_235c683e3fb36a7d",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.461
+  },
+  {
+   "a": "rc_ffb11ff8fd52bc1c",
+   "b": "rc_015040412f1c0b45",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.455
+  },
+  {
+   "a": "rc_53e4b91ca2c72179",
+   "b": "rc_af9136cf75e71656",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.477
+  },
+  {
+   "a": "rc_47c70ecbc1685c3e",
+   "b": "rc_40524d08b8b61415",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.41
+  },
+  {
+   "a": "rc_b85f2e81b0ae853c",
+   "b": "rc_0431d12c36c6486f",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.495
+  },
+  {
+   "a": "rc_781a503efc84fa2e",
+   "b": "rc_1b376f59a4c8cf2f",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.447
+  },
+  {
+   "a": "rc_da821c35b0f31c8c",
+   "b": "rc_906ecaa950e4f7ca",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.495
+  },
+  {
+   "a": "rc_96c40edcf13e4afe",
+   "b": "rc_27ab7c4147c3b169",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.463
+  },
+  {
+   "a": "rc_184f6591fcf5453f",
+   "b": "rc_5c909d28cc228da9",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.494
+  },
+  {
+   "a": "rc_63a7c47053f5e8a0",
+   "b": "rc_ddd9286dc6964d30",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.495
+  },
+  {
+   "a": "rc_59181ada0190caea",
+   "b": "rc_9d96f028954d844d",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.437
+  },
+  {
+   "a": "rc_406f04e131949ca1",
+   "b": "rc_88d0e1817a572a77",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.487
+  },
+  {
+   "a": "rc_2c6988feb9f39c41",
+   "b": "rc_f687cf473799f173",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.403
+  },
+  {
+   "a": "rc_140935608f7b65da",
+   "b": "rc_3a109b2dc9ec8c0f",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.448
+  },
+  {
+   "a": "rc_39ff36685561aa56",
+   "b": "rc_56bb00c8724f2998",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.48
+  },
+  {
+   "a": "rc_186ccdde619af071",
+   "b": "rc_5e87b5a77ffde211",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.362
+  },
+  {
+   "a": "rc_a110958e8435b6ff",
+   "b": "rc_6b1d96c6faff50ad",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.482
+  },
+  {
+   "a": "rc_d3ea9e1c736a7f9e",
+   "b": "rc_0783d9ae2013beb6",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.454
+  },
+  {
+   "a": "rc_7e67ec8bde2eeaf3",
+   "b": "rc_ad44011ef4fa1b21",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.464
+  },
+  {
+   "a": "rc_07c3b91e3df0176e",
+   "b": "rc_a418742a5750451b",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.478
+  },
+  {
+   "a": "rc_e1c4c313bb3698f9",
+   "b": "rc_b60a6bc9f8b2c02c",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.45
+  },
+  {
+   "a": "rc_f0280f6f0502bee1",
+   "b": "rc_8c4a778386be0029",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.494
+  },
+  {
+   "a": "rc_8dfd92e053612fac",
+   "b": "rc_ff4339eebb5119b5",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.44
+  },
+  {
+   "a": "rc_7c2e3465d44cf76a",
+   "b": "rc_863ab7934dbc9682",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.46
+  },
+  {
+   "a": "rc_c258d5825d4debb7",
+   "b": "rc_40fce7deb75a750e",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.421
+  },
+  {
+   "a": "rc_58fac27d74e4b9a4",
+   "b": "rc_4a922819ed2f8de1",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.428
+  },
+  {
+   "a": "rc_a9784f7213c97b69",
+   "b": "rc_567986cd432168ab",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.477
+  },
+  {
+   "a": "rc_4f95592f4e8fe081",
+   "b": "rc_a37d1215d9fe92a7",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.473
+  },
+  {
+   "a": "rc_2675acb039051a80",
+   "b": "rc_6f503a42f9ca0a48",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.488
+  },
+  {
+   "a": "rc_d7d31a61f55f3d93",
+   "b": "rc_9991686eb67f4fb1",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.468
+  },
+  {
+   "a": "rc_67ef38dbcf48e20e",
+   "b": "rc_b646f4b41b2f9b01",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.487
+  },
+  {
+   "a": "rc_5dc23be81b1586ff",
+   "b": "rc_130904f912f9e3f7",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.466
+  },
+  {
+   "a": "rc_8836f89f677a4dd0",
+   "b": "rc_2f4da5043d3ad2cf",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.499
+  },
+  {
+   "a": "rc_b2f7ce8f2702aa8d",
+   "b": "rc_ab172eb585ff3d51",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.419
+  },
+  {
+   "a": "rc_edc79fec0bdbc4b0",
+   "b": "rc_7e9fb1713c3a38ad",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.426
+  },
+  {
+   "a": "rc_08f90d45c2ca5a1d",
+   "b": "rc_d1ffa37e1dce4c0a",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.495
+  },
+  {
+   "a": "rc_9595e5724f0f3f75",
+   "b": "rc_431544069cf518b6",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.437
+  },
+  {
+   "a": "rc_2a9ea2e96be01a50",
+   "b": "rc_7000d4a99dac1d87",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.454
+  },
+  {
+   "a": "rc_0d50d3f0d1689ade",
+   "b": "rc_0802882030d04c4f",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.423
+  },
+  {
+   "a": "rc_360249ad2b8c75eb",
+   "b": "rc_4ee7bb86920c2d7a",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.424
+  },
+  {
+   "a": "rc_0a96f273b30b88de",
+   "b": "rc_e2b4f1338f1be897",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.401
+  },
+  {
+   "a": "rc_08a650825cee90f6",
+   "b": "rc_2dcc13142e9d3186",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.394
+  },
+  {
+   "a": "rc_405fec84d277f079",
+   "b": "rc_6cca08c6ea9b4f42",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.499
+  },
+  {
+   "a": "rc_c056e6162fb09711",
+   "b": "rc_a953e98600865803",
+   "same": false,
+   "stratum": "random_far",
+   "similarity": 0.498
+  }
+ ]
+}

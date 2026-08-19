@@ -1,0 +1,139 @@
+{
+  "by_source_type": {
+    "news": 0.4447,
+    "other": 0.4467,
+    "peer_reviewed": 0.6377,
+    "preprint": 0.5085
+  },
+  "highest": [
+    {
+      "contributions": {
+        "citations": 0.2,
+        "corroboration": 0.05,
+        "recency": 0.108824,
+        "source_type": 0.3825,
+        "venue": 0.05
+      },
+      "features": {
+        "citations": 1.0,
+        "corroboration": 0.5,
+        "recency": 0.725491,
+        "source_type": 0.85,
+        "venue": 0.5
+      },
+      "score": 0.791324,
+      "source_id": "src_5d537c86675a08fb",
+      "source_type": "peer_reviewed"
+    },
+    {
+      "contributions": {
+        "citations": 0.131937,
+        "corroboration": 0.05,
+        "recency": 0.143594,
+        "source_type": 0.3825,
+        "venue": 0.05
+      },
+      "features": {
+        "citations": 0.659684,
+        "corroboration": 0.5,
+        "recency": 0.957291,
+        "source_type": 0.85,
+        "venue": 0.5
+      },
+      "score": 0.758031,
+      "source_id": "src_f833cbe30e7ea008",
+      "source_type": "peer_reviewed"
+    },
+    {
+      "contributions": {
+        "citations": 0.139493,
+        "corroboration": 0.05,
+        "recency": 0.108824,
+        "source_type": 0.3825,
+        "venue": 0.05
+      },
+      "features": {
+        "citations": 0.697463,
+        "corroboration": 0.5,
+        "recency": 0.725491,
+        "source_type": 0.85,
+        "venue": 0.5
+      },
+      "score": 0.730816,
+      "source_id": "src_95260d04d377b2fc",
+      "source_type": "peer_reviewed"
+    }
+  ],
+  "independence": {
+    "clusters": 364,
+    "clusters_by_reason": {},
+    "effective_source_count": 364,
+    "examples": [],
+    "largest_cluster": 1,
+    "non_singleton_clusters": 0,
+    "over_count_factor": 1.0,
+    "sources": 364,
+    "sources_in_non_singleton_clusters": 0
+  },
+  "lowest": [
+    {
+      "contributions": {
+        "citations": 0.0,
+        "corroboration": 0.05,
+        "recency": 0.101541,
+        "source_type": 0.1575,
+        "venue": 0.05
+      },
+      "features": {
+        "citations": 0.0,
+        "corroboration": 0.5,
+        "recency": 0.676939,
+        "source_type": 0.35,
+        "venue": 0.5
+      },
+      "score": 0.359041,
+      "source_id": "src_cf6724083724551c",
+      "source_type": "news"
+    },
+    {
+      "contributions": {
+        "citations": 0.0,
+        "corroboration": 0.05,
+        "recency": 0.047368,
+        "source_type": 0.1575,
+        "venue": 0.05
+      },
+      "features": {
+        "citations": 0.0,
+        "corroboration": 0.5,
+        "recency": 0.315788,
+        "source_type": 0.35,
+        "venue": 0.5
+      },
+      "score": 0.304868,
+      "source_id": "src_54ec769f6b65c6a1",
+      "source_type": "news"
+    },
+    {
+      "contributions": {
+        "citations": 0.0,
+        "corroboration": 0.05,
+        "recency": 0.006346,
+        "source_type": 0.1575,
+        "venue": 0.05
+      },
+      "features": {
+        "citations": 0.0,
+        "corroboration": 0.5,
+        "recency": 0.042309,
+        "source_type": 0.35,
+        "venue": 0.5
+      },
+      "score": 0.263846,
+      "source_id": "src_7ba6feb232c31e23",
+      "source_type": "news"
+    }
+  ],
+  "mean_score": 0.545194,
+  "sources": 364
+}
