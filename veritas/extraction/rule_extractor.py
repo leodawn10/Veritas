@@ -92,8 +92,16 @@ _POPULATION = re.compile(
     r"(?:\s+(?:aged|over|under|with|without)\s+[\w\s\d\-]{2,40})?)",
     re.IGNORECASE,
 )
+# A unit must not match a prefix of a longer token. Without the trailing
+# lookahead, "HDL (MD = 1.97 mg/dL" matched "1.97 mg/d" -- a concentration
+# recorded as a dose, on an intervention (time-restricted eating) that has no
+# dose at all. A phantom dose is not inert: the equivalence gate blocks merges
+# on dose conflict, and Phase 2's typology reads a dose difference as
+# scope_mismatch, the one rule that suppresses a finding rather than surfacing
+# it. Long unit forms precede their own prefixes so "5 grams" still parses.
 _DOSE = re.compile(
-    r"\b(\d+(?:[.,]\d+)?\s*(?:mg|g|µg|mcg|IU|mmol|mL|kcal)(?:\s*/\s*(?:day|d|kg|week))?)",
+    r"\b(\d+(?:[.,]\d+)?\s*(?:mg|mcg|µg|grams?|g|IU|mmol|mL|kcal)"
+    r"(?:\s*/\s*(?:day|d|kg|week))*)(?![\w/])",
     re.IGNORECASE,
 )
 _TIMEFRAME = re.compile(
