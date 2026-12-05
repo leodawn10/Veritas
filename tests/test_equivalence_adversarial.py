@@ -160,3 +160,57 @@ class TestConfidenceIntervalIsNotAnEffectSize:
         qa = _extract_qualifiers("SMD (Hedges's g) -0.26, 95% CI -0.51, 0.00.")
         qb = _extract_qualifiers("SMD (Hedges's g) -0.30, 95% CI -0.55, -0.05.")
         assert qualifiers_conflict(qa, qb) == "effect_size"
+
+
+class TestConcentrationIsNotADose:
+    """Regression test: `mg/dL` is a concentration, not a dose.
+
+    The dose regex had no boundary after its unit, so "HDL (MD = 1.97 mg/dL)"
+    captured "1.97 mg/d" -- an effect size recorded as a dose on a claim about
+    time-restricted eating, an intervention with no dose at all. A phantom dose
+    is not inert: the equivalence gate blocks merges on dose conflict, and
+    Phase 2's typology reads a dose difference as scope_mismatch, the one rule
+    that suppresses a finding rather than surfacing it.
+    """
+
+    def test_mg_per_dl_is_not_captured_as_a_dose(self):
+        from veritas.extraction.rule_extractor import _extract_qualifiers
+
+        q = _extract_qualifiers(
+            "Compared with control interventions, TRE significantly improved "
+            "HDL (MD = 1.97 mg/dL, 95% CI: 0.96 to 2.99)."
+        )
+        assert "dose" not in q, f"captured a dose from a concentration: {q.get('dose')!r}"
+
+    def test_mmol_per_litre_is_not_captured_as_a_dose(self):
+        from veritas.extraction.rule_extractor import _extract_qualifiers
+
+        assert "dose" not in _extract_qualifiers("LDL fell by 0.4 mmol/L over 12 weeks.")
+
+    def test_real_doses_still_parse(self):
+        from veritas.extraction.rule_extractor import _extract_qualifiers
+
+        for text, expected in [
+            ("Supplementation with 2000 IU/day of vitamin D reduced deficiency.", "2000 IU/day"),
+            ("3 g/day EPA and DHA lowered triglycerides in adults.", "3 g/day"),
+            ("Sodium intake below 2300 mg/day was associated with lower risk.", "2300 mg/day"),
+            ("A daily dose of 250 mcg selenium was well tolerated.", "250 mcg"),
+            # Found by scanning the corpus: the first version of this guard
+            # rejected stacked per-units, losing a genuine dose.
+            ("Rats were treated with oral high-dose EPA (600 mg/kg/day) daily.", "600 mg/kg/day"),
+        ]:
+            assert _extract_qualifiers(text).get("dose") == expected
+
+    def test_areal_density_is_not_a_dose(self):
+        """`g/cm2` is a bone-density unit; it appeared as a phantom dose in the corpus."""
+        from veritas.extraction.rule_extractor import _extract_qualifiers
+
+        assert "dose" not in _extract_qualifiers(
+            "Mean BMD was 0.931 plus or minus 0.10 g/cm2 at the lumbar spine in adults."
+        )
+
+    def test_long_unit_forms_survive_the_prefix_guard(self):
+        """`grams?` must precede `g` in the alternation, or "5 grams" stops matching."""
+        from veritas.extraction.rule_extractor import _extract_qualifiers
+
+        assert _extract_qualifiers("Participants ate 5 grams of fibre daily.")["dose"] == "5 grams"
